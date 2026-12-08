@@ -203,6 +203,62 @@ def write_daily(items: list[dict], excluded: list[dict], source_updated: str, da
     return True
 
 
+def sync_events_from_notes() -> bool:
+    """이용자 워크스페이스의 경품 응모 노트(notes.md)에서 아직 마감 전인 이벤트를 가져와
+    events.json 에 없는 것만 추가한다. 파일이 없는 곳(GitHub Actions)에서는 조용히 건너뛴다."""
+    workspace = ROOT.parent
+    notes_files = sorted(workspace.glob("scheduled-actions/*경품*자동*응모/notes.md"))
+    if not notes_files or not EVENTS_PATH.exists():
+        return False
+
+    data = json.loads(EVENTS_PATH.read_text(encoding="utf-8"))
+    events = data.get("events", [])
+    known = {ev.get("url", "").strip() for ev in events}
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    added = 0
+
+    for notes in notes_files:
+        for line in notes.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line.startswith("|") or "---" in line:
+                continue
+            cells = [c.strip() for c in re.split(r"(?<!\\)\|", line)[1:-1]]
+            if len(cells) < 8 or not re.match(r"^\d{4}-\d{2}-\d{2}$", cells[0]):
+                continue
+            status, url_cell, deadline, announce = cells[7], cells[6], cells[4], cells[5]
+            if "발표" not in status and "응모" not in status:
+                continue
+            url_m = re.search(r"https?://[^\s\)\]>]+", url_cell)
+            if not url_m:
+                continue
+            url = url_m.group(0).rstrip(".,")
+            m = re.match(r"^(\d{4}-\d{2}-\d{2})", deadline)
+            if not m or m.group(1) < today:
+                continue
+            if url in known:
+                continue
+            events.append(
+                {
+                    "name": cells[1].replace("\\|", "|"),
+                    "host": cells[2].replace("\\|", "|"),
+                    "prize": cells[3].replace("\\|", "|"),
+                    "deadline": m.group(1),
+                    "announce": announce.replace("\\|", "|"),
+                    "url": url,
+                }
+            )
+            known.add(url)
+            added += 1
+
+    if not added:
+        return False
+
+    data["events"] = events
+    EVENTS_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    log(f"events.json: 노트에서 새 이벤트 {added}건 추가")
+    return True
+
+
 def prune_events() -> bool:
     if not EVENTS_PATH.exists():
         return False
@@ -246,6 +302,7 @@ def main() -> int:
 
     log(f"페이지에서 {len(items)}건 수집 (SNS 조건 {len(excluded)}건 제외, 원본 갱신 {source_updated or '–'})")
     write_daily(items, excluded, source_updated, date_label)
+    sync_events_from_notes()
     prune_events()
     return 0
 
