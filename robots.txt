@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://recon987.github.io/daily-ssalmeok/sitemap.xml
