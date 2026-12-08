@@ -15,15 +15,19 @@
     return parts; // en-CA -> YYYY-MM-DD
   }
 
+  // 'YYYY-MM-DD' -> UTC 자정 타임스탬프 (날짜 계산용, 시간대 영향 없음)
+  function dayStamp(dateStr) {
+    var p = String(dateStr).split("-");
+    return Date.UTC(+p[0], +p[1] - 1, +p[2]);
+  }
+
   function kstLabel(dateStr) {
-    var d = new Date(dateStr + "T00:00:00+09:00");
+    var d = new Date(dayStamp(dateStr));
     return d.getUTCMonth() + 1 + "월 " + d.getUTCDate() + "일 " + WEEK[d.getUTCDay()] + "요일";
   }
 
   function daysUntil(dateStr) {
-    var today = new Date(kstNow() + "T00:00:00+09:00").getTime();
-    var target = new Date(dateStr + "T00:00:00+09:00").getTime();
-    return Math.round((target - today) / 86400000);
+    return Math.round((dayStamp(dateStr) - dayStamp(kstNow())) / 86400000);
   }
 
   function el(tag, cls, text) {
