@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>매일 쌀먹 — 오늘의 네이버페이 적립·경품·추천코드</title>
+<meta name="description" content="매일 아침 9시·오후 2시 자동 갱신되는 네이버페이 클릭 적립 링크, 진행 중인 공공·대기업 경품 이벤트, 설문 패널 추천코드를 한 페이지에 모았습니다.">
+<meta name="theme-color" content="#0f9d58">
+<meta property="og:type" content="website">
+<meta property="og:title" content="매일 쌀먹 — 오늘의 네이버페이 적립·경품·추천코드">
+<meta property="og:description" content="오늘의 네이버페이 클릭 적립 링크 + 진행 중인 경품 이벤트 + 설문 패널 추천코드. 매일 자동 갱신.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="hero-kicker">매일 아침 9시 · 오후 2시 자동 갱신</p>
+    <h1>오늘의 쌀먹</h1>
+    <p class="hero-sub" id="heroDate">불러오는 중…</p>
+    <nav class="pills" aria-label="바로가기">
+      <a href="#npay">네이버페이 적립</a>
+      <a href="#events">경품·퀴즈</a>
+      <a href="#panels">추천코드</a>
+      <a href="#prompt">자동화 프롬프트</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 1. 네이버페이 클릭 적립 -->
+  <section id="npay">
+    <div class="sec-head">
+      <h2>오늘의 네이버페이 클릭 적립</h2>
+      <p class="sec-sub">SNS 팔로우·구독 조건이 붙은 건 빼고, 누르기만 하면 되는 링크만 모았습니다.</p>
+    </div>
+
+    <div class="stat-row" id="npayStats">
+      <div class="stat"><span class="stat-num" id="statCount">–</span><span class="stat-label">적립 링크</span></div>
+      <div class="stat"><span class="stat-num" id="statPoints">–</span><span class="stat-label">합계(최대)</span></div>
+      <div class="stat"><span class="stat-num" id="statDone">0</span><span class="stat-label">오늘 완료</span></div>
+    </div>
+
+    <p class="hint">카드를 누르면 적립 페이지가 열립니다. 왼쪽 동그라미를 누르면 오늘 한 것으로 표시돼요.</p>
+
+    <div id="npayList" class="list"><p class="loading">불러오는 중…</p></div>
+    <p class="foot-note" id="npayFoot"></p>
+  </section>
+
+  <!-- 2. 경품·퀴즈 -->
+  <section id="events">
+    <div class="sec-head">
+      <h2>진행 중인 공공·대기업 경품·퀴즈</h2>
+      <p class="sec-sub">마감이 지난 이벤트는 자동으로 숨겨집니다.</p>
+    </div>
+    <div id="eventList" class="list"><p class="loading">불러오는 중…</p></div>
+  </section>
+
+  <!-- 3. 설문 패널 추천코드 -->
+  <section id="panels">
+    <div class="sec-head">
+      <h2>설문 패널 가입 + 추천코드</h2>
+      <p class="sec-sub">가입할 때 아래 코드를 넣으면 서로 적립됩니다. 코드를 눌러 복사하세요.</p>
+    </div>
+
+    <div class="panel-card">
+      <div class="panel-top">
+        <div>
+          <h3>헤이폴</h3>
+          <p class="panel-benefit">가입 시 200P · 네이버페이 100원 단위 전환</p>
+        </div>
+        <a class="btn btn-ghost" href="https://www.heypoll.co.kr/sign-up" target="_blank" rel="noopener noreferrer">가입하기</a>
+      </div>
+      <button class="code" data-copy="bLjGhjK" type="button">
+        <span class="code-label">추천코드</span>
+        <code>bLjGhjK</code>
+        <span class="copy-tag">복사</span>
+      </button>
+    </div>
+
+    <div class="panel-card">
+      <div class="panel-top">
+        <div>
+          <h3>티패널</h3>
+          <p class="panel-benefit">가입 축하 500원 · 15일·말일 정산</p>
+        </div>
+        <a class="btn btn-ghost" href="https://www.tpanel.kr/?JoinKey=958AECF0" target="_blank" rel="noopener noreferrer">추천링크로 가입</a>
+      </div>
+      <button class="code" data-copy="958AECF0" type="button">
+        <span class="code-label">추천코드</span>
+        <code>958AECF0</code>
+        <span class="copy-tag">복사</span>
+      </button>
+      <p class="panel-link">추천링크 <span class="mono">tpanel.kr/?JoinKey=958AECF0</span> 로 들어가면 코드가 자동 입력됩니다.</p>
+    </div>
+
+    <div class="panel-card">
+      <div class="panel-top">
+        <div>
+          <h3>한국갤럽패널</h3>
+          <p class="panel-benefit">신규 가입 추천 보상 · 1,000P부터 전환</p>
+        </div>
+        <a class="btn btn-ghost" href="https://panel.gallup.co.kr" target="_blank" rel="noopener noreferrer">가입하기</a>
+      </div>
+      <button class="code" data-copy="recon987" type="button">
+        <span class="code-label">추천인 아이디</span>
+        <code>recon987</code>
+        <span class="copy-tag">복사</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 4. 프롬프트 -->
+  <section id="prompt">
+    <div class="sec-head">
+      <h2>자동 쌀먹 프롬프트</h2>
+      <p class="sec-sub">AI 어시스턴트에게 그대로 붙여 넣으면 설문 패널 가입부터 경품 자동 응모까지 세팅해 줍니다. 아래 프롬프트에는 추천코드가 미리 들어 있습니다.</p>
+    </div>
+
+    <div class="prompt-box">
+      <div class="prompt-bar">
+        <span>전체 프롬프트</span>
+        <button class="btn btn-solid" id="copyPrompt" type="button">전체 복사</button>
+      </div>
+      <details>
+        <summary>프롬프트 내용 보기</summary>
+        <pre id="promptText">지금부터 내 전용 '자동 쌀먹 시스템'을 처음부터 한 번에 세팅해 줘. 내가 따로 챙기지 않아도 클라우드에서 알아서 돌아가도록 아래 4단계를 순서대로 실행해.
+
+[원칙]
+- 광고·마케팅 수신 동의(이메일/SMS/푸시)는 필수 항목이 아니면 전부 미체크하고, 광고 동의가 필수인 이벤트는 응모하지 마.
+- SNS 팔로우·공유·댓글 인증이 필요한 이벤트는 제외하고, 웹 폼·퀴즈·설문 위주로 진행해.
+- 본인인증(PASS/SMS), 보안문자, 비밀번호 저장이 필요할 때만 나한테 입력 카드로 요청하고, 나머지는 물어보지 말고 진행해.
+- 현금 출금이나 네이버페이 교환이 가능한 최소 금액에 도달하면 나한테 출금 알림을 띄워줘.
+
+[1단계: 핵심 설문 패널 가입 & 매일 18:30 자동 순회 등록]
+먼저 원격 브라우저에서 잘 돌아가고 적립이 잘 되는 핵심 10곳부터 내 기본 정보로 가입해 줘. 가입 시 추천인 입력란이 있으면 아래 추천인/코드를 꼭 적용하고, 로그인 정보는 볼트에 저장해 줘.
+
+1. 헤이폴 (https://www.heypoll.co.kr/sign-up / 추천코드: bLjGhjK — 추천 즉시 적립 + 네이버페이 100원 단위 교환)
+2. 한국갤럽패널 (https://panel.gallup.co.kr / 추천인: recon987)
+3. 키위서베이 (https://kiwisurvey.kr — 추천 이벤트 진행 중일 경우 추천코드 입력)
+4. 스마트패널 (https://new.smartpanel.kr — 신규가입 오픈 시 가입, 현금 출금 가능)
+5. 나우앤서베이 (https://www.nownsurvey.com — 가입 시 추천코드 확인)
+
+▶ 원격 자동화가 안정적인 추가 5곳
+
+6. 티패널 (https://www.tpanel.kr/?JoinKey=958AECF0 / 추천코드: 958AECF0 — 가입 축하 적립 + 정기조사)
+7. 한국리서치 마스터샘플 (https://www.hrc-ms.com — 기초조사 완료 시 적립)
+8. 패널나우 (https://www.panelnow.co.kr — 출석·퀵폴·뽑기, 2,000원부터 현금 출금)
+9. 패널퀸 (https://www.panel-queen.com — 출석왕·기본속성조사)
+10. R패널 (https://panel.randr.co.kr — 계좌 등록 후 고단가 조사 참여)
+
+▶ 아래 패널은 브라우저 환경 제한이 있으니 위 10곳 세팅 후 원할 때만 선택 진행해 줘 (기본 순회에서는 제외 가능)
+- 엠브레인 패널파워 (https://www.panel.co.kr — 웹 로그인 시 이미지 보안문자 차단, 메일 초대 링크만 참여 가능)
+- 두잇서베이 (https://www.dooit.co.kr — 자체 출석은 가능하나 제휴 설문 라우팅 루프 있음)
+- 라쿠텐 인사이트 (https://insight.rakuten.kr — 일부 설문 자동보안 경고 발생)
+- 위즈패널 (https://wizpanel.co.kr — 네이버 로그인 캡차로 직접/QR 로그인 필요)
+- (참고: 오피니언월드는 신분증+셀카 인증 요구, 서베이링크는 클라우드 접속 차단(403)으로 제외)
+
+가입이 끝난 패널은 '매일 18:30' 정기 스케줄로 등록해서 출석체크·퀵폴 참여 및 참여 가능한 신규 본조사 목록·단가를 매일 정리해서 알려줘.
+
+[2단계: 매일 11:00 공공·대기업 경품 이벤트 자동 응모 등록]
+매일 오전 11:00에 공공기관·지자체·대기업 만족도 조사 및 퀴즈 경품 이벤트를 탐색해서 자동 응모하는 정기 스케줄을 등록하고, 오늘 바로 참여 가능한 이벤트부터 1차로 응모해 줘. 응모 내역(이벤트명·경품·마감일·발표일·URL)은 작업 노트에 누적 기록해 줘.
+
+[3단계: 쇼핑 리뷰·적립 루틴 관리]
+쿠팡·네이버 쇼핑 구매확정 및 한달사용 포토 리뷰 오픈 일정이 있으면 놓치지 않게 일정 알림을 걸어 두고, 적립 가능 건을 챙겨 줘.
+
+[4단계: '쌀먹 대시보드' 미니앱 제작 및 연동]
+위 1~3단계가 한눈에 보이도록 내 전용 '쌀먹 대시보드' 미니앱을 만들어 줘.
+- 상단: 총 벌어들인 돈(누적 적립액), 오늘 번 돈, 일별 수익 막대차트
+- 탭 구성: ① 일별 수익 상세 ② 경품 응모·발표대기 현황 ③ 설문 패널 가입·적립 현황 ④ 가동 중인 자동화 루틴
+- 하단 버튼: [현황 새로고침] / [오늘 쌀먹 바로 실행]
+
+지금 바로 1단계 핵심 5곳부터 가입을 시작해 줘! 본인인증이나 계정 입력이 필요하면 카드로 띄워 줘</pre>
+      </details>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <p>적립 링크 출처: <a href="https://appchicken.co.kr/naverpay" target="_blank" rel="noopener noreferrer">앱치킨 네이버페이 포인트 페이지</a> · 매일 09:00·14:00 자동 갱신</p>
+    <p>이 페이지의 추천코드는 페이지 주인의 추천 코드입니다. 각 사이트 정책에 따라 혜택·적립 조건이 달라질 수 있고, 이벤트는 조기 종료될 수 있습니다.</p>
+    <p id="buildStamp"></p>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

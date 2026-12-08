@@ -1,0 +1,87 @@
+{
+  "updated_at": "2026-12-08",
+  "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
+  "events": [
+    {
+      "name": "분리배출 올바로 알기 퀴즈 이벤트 (11월)",
+      "host": "부산광역시 연제구",
+      "prize": "문화상품권",
+      "deadline": "2026-12-09",
+      "announce": "연제구 공고",
+      "url": "https://form.naver.com/response/FK6PWxCVmrW"
+    },
+    {
+      "name": "청정하남 12월 독자퀴즈",
+      "host": "하남시",
+      "prize": "기프티콘 추첨 (인원 미정)",
+      "deadline": "2026-12-12",
+      "announce": "하남시 공고",
+      "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366"
+    },
+    {
+      "name": "2026 정부 디지털 소통 활동 온라인 평가",
+      "host": "문화체육관광부",
+      "prize": "디지털 온누리상품권 3만원(50명) · 커피(450명)",
+      "deadline": "2026-12-13",
+      "announce": "2026-12-17",
+      "url": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7"
+    },
+    {
+      "name": "식품이력퀴즈 이벤트 — 이력제품 찾아보자",
+      "host": "식품안전정보원",
+      "prize": "아이스 아메리카노 쿠폰(100명)",
+      "deadline": "2026-12-14",
+      "announce": "2026-12-18",
+      "url": "https://naver.me/F93CBfZg"
+    },
+    {
+      "name": "2026 쌀력고사 | 듣기평가 이벤트 (4문항)",
+      "host": "한국쌀산업연합회",
+      "prize": "네이버페이 포인트 5,000원권 (1,000명)",
+      "deadline": "2026-12-14",
+      "announce": "2026-12-17",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform"
+    },
+    {
+      "name": "퀴즈풀고 맥북받자! 에너지정책소통센터 홍보캠페인",
+      "host": "한국에너지정보문화재단",
+      "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명 (총 313명)",
+      "deadline": "2026-12-17",
+      "announce": "2026-12-18",
+      "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A"
+    },
+    {
+      "name": "쉽게 배우는 사회연대경제 공익캠페인 — 능력고사 (5문항)",
+      "host": "행정안전부 · 다음(DK비즈니스센터)",
+      "prize": "BBQ치킨·도미노피자·BHC 각 20명, 투썸·이디야 아메리카노 각 100명, 메가커피 5천원권 100명 (총 360명)",
+      "deadline": "2026-12-20",
+      "announce": "2026-12-24",
+      "url": "https://campaign.daum-kg.net/2026sse/"
+    },
+    {
+      "name": "방송통계포털 12월 OX 퀴즈",
+      "host": "통계청 방송통계포털",
+      "prize": "커피 기프티콘 200명 (그 외 상품권·치킨)",
+      "deadline": "2026-12-21",
+      "announce": "2026-12-23",
+      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html"
+    },
+    {
+      "name": "2026년 행복원주 12월 제564호 독자퀴즈",
+      "host": "원주시 시정홍보실",
+      "prize": "온누리상품권 (소정, 인원 미정)",
+      "deadline": "2026-12-25",
+      "announce": "2027-01-01경",
+      "url": "https://www.wonju.go.kr/media/selectQuiz.do?key=771&quizNo=130&pageIndex=1"
+    },
+    {
+      "name": "「서울, 모두를 위한 기본교육」 EVENT01 서울교육비전 집중탐사",
+      "host": "서울특별시교육청 · 다음(DK비즈니스센터)",
+      "prize": "BHC 후라이드콤보+콜라 15명 · 메가MGC커피 딸콩 세트 150명",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-08 11:00",
+      "url": "https://campaign.daum-kg.net/edu4all/"
+    }
+  ],
+  "expired": []
+}
