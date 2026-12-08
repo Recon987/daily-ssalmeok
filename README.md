@@ -7,7 +7,7 @@
 
 [![오늘의 쌀먹 바로 열기](https://img.shields.io/badge/%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%8C%80%EB%A8%B9%20%EB%B0%94%EB%A1%9C%20%EC%97%B4%EA%B8%B0-0f9d58?style=for-the-badge&logo=githubpages&logoColor=white)](https://recon987.github.io/daily-ssalmeok/)
 
-[![자동 갱신](https://img.shields.io/badge/%EC%9E%90%EB%8F%99%20%EA%B0%B1%EC%8B%A0-09%3A00%20%C2%B7%2014%3A00%20KST-2f6f4f?style=flat-square)](https://github.com/Recon987/daily-ssalmeok/actions/workflows/update.yml)
+[![자동 갱신](https://img.shields.io/badge/%EC%9E%90%EB%8F%99%20%EA%B0%B1%EC%8B%A0-09%3A00%20%C2%B7%2014%3A00%20KST-2f6f4f?style=flat-square)](https://github.com/Recon987/daily-ssalmeok/actions)
 ![모바일 우선](https://img.shields.io/badge/%EB%AA%A8%EB%B0%94%EC%9D%BC%20%EC%9A%B0%EC%84%A0-555555?style=flat-square)
 ![설치 없음](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%97%86%EC%9D%8C-555555?style=flat-square)
 
@@ -59,7 +59,7 @@ data/daily.json               오늘의 적립 링크 (자동 생성 — 직접 
 data/events.json              경품·퀴즈 이벤트 목록 (직접 관리)
 scripts/update_data.py        적립 링크 수집 + 마감 이벤트 정리
 setup/                        워크플로 설치용 사본과 안내
-.github/workflows/update.yml  갱신 → 데이터 커밋 → GitHub Pages 배포
+.github/workflows/update.yml  갱신 → 데이터 커밋 → GitHub Pages 배포 (설치: setup/README.md)
 ```
 
 ## 데이터 갱신 스크립트
@@ -69,7 +69,7 @@ setup/                        워크플로 설치용 사본과 안내
 1. `appchicken.co.kr/naverpay`에서 오늘자 네이버페이 클릭 적립 항목을 긁어 `data/daily.json`을 만듭니다. 인스타그램 팔로우·유튜브 구독 등 SNS 조건 항목은 걸러 내고, 제외한 목록도 `excluded`에 남깁니다.
 2. `data/events.json`에서 마감일(`deadline`, KST)이 지난 이벤트를 `expired`로 옮깁니다.
 
-GitHub Actions(`.github/workflows/update.yml`)가 매일 09:00·14:00 KST에 이 스크립트를 돌리고, 바뀐 데이터를 커밋한 뒤 Pages로 배포합니다. 수동으로 돌려 보려면:
+GitHub Actions(`.github/workflows/update.yml`)가 매일 09:00·14:00 KST에 이 스크립트를 돌리고, 바뀐 데이터를 커밋한 뒤 Pages로 배포합니다. 이 워크플로 파일은 앱 권한 때문에 자동으로 올라가지 않으므로, 아직 없다면 [setup/README.md](setup/README.md)의 안내대로 `setup/update-workflow.yml` 사본을 한 번만 추가해 주세요. 그전까지는 `main`에 푸시할 때마다 Pages가 배포되고, 데이터 갱신은 직접 실행하면 됩니다.
 
 ```bash
 python3 scripts/update_data.py
