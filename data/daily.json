@@ -1,89 +1,74 @@
 {
   "date": "2026-12-09",
-  "date_label": "12월 8일",
-  "generated_at": "2026-12-09T00:09:44+09:00",
-  "generated_at_kst": "2026-12-09 00:09 KST",
+  "date_label": "12월 9일",
+  "generated_at": "2026-12-09T09:02:53+09:00",
+  "generated_at_kst": "2026-12-09 09:02 KST",
   "source": "https://appchicken.co.kr/naverpay",
-  "source_updated": "2026년 12월 8일 02:04 기준",
-  "total_links": 72,
-  "item_count": 69,
-  "excluded_count": 3,
+  "source_updated": "2026년 12월 9일 02:14 기준",
+  "total_links": 73,
+  "item_count": 72,
+  "excluded_count": 1,
   "excluded": [
     {
-      "name": "플러스클로버 인스타그램 팔로우",
-      "reason": "인스타"
-    },
-    {
-      "name": "헬스조선 유튜브 구독",
-      "reason": "유튜브"
-    },
-    {
-      "name": "SK에코플랜트 유튜브 구독",
+      "name": "단꿈e 유튜브 구독",
       "reason": "유튜브"
     }
   ],
   "items": [
     {
-      "name": "결제홈 하단 위아래 스크롤 15초 보기",
-      "note": "부계정 가능, 계정당 월 5회까지 적립",
-      "url": "https://new-m.pay.naver.com/historybenefit/home",
-      "points": 15,
-      "is_new": true
-    },
-    {
       "name": "파파존스",
-      "note": "이벤트 기간 내11시 or 17시 오픈",
+      "note": "이벤트 기간 내17시 오픈",
       "url": "https://ofw.adison.co/u/naverpay/ads/730013",
       "points": 12,
       "is_new": true
     },
     {
       "name": "파파존스",
-      "note": "이벤트 기간 내11시 or 17시 오픈",
+      "note": "이벤트 기간 내17시 오픈",
       "url": "https://insurance.pay.naver.com/?inflow=point_category",
       "points": 12,
       "is_new": true
     },
     {
-      "name": "파파존스",
-      "note": "이벤트 기간 내 11시 or 17시 오픈",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1274912",
-      "points": 12,
-      "is_new": true
-    },
-    {
       "name": "SK Telecom T 로밍",
-      "note": "이벤트 기간 내 자정 오픈 예상",
+      "note": "이벤트 기간 내 자정 오픈, 마감 빠름",
       "url": "https://ofw.adison.co/u/naverpay/ads/1284617",
       "points": 12,
       "is_new": true
     },
     {
-      "name": "키움증권",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261208_1030",
+      "name": "모두투어",
+      "note": "이벤트 기간 내 08시 오픈",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1287751",
+      "points": 12,
+      "is_new": true
+    },
+    {
+      "name": "파파존스",
+      "note": "이벤트 기간 내 17시 오픈",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1274912",
+      "points": 12,
+      "is_new": true
+    },
+    {
+      "name": "결제홈 하단 위아래 스크롤 15초 보기",
+      "note": "부계정 가능, 계정당 월 5회까지 적립",
+      "url": "https://new-m.pay.naver.com/historybenefit/home",
       "points": 10,
       "is_new": true
     },
     {
-      "name": "키움증권",
+      "name": "네이버예약",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261208_1033",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261209_1031",
       "points": 10,
       "is_new": true
     },
     {
-      "name": "렉서스",
+      "name": "네이버예약",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261208_1816",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261209_1033",
       "points": 10,
-      "is_new": true
-    },
-    {
-      "name": "네이버 캘린더",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120107_2612_1208",
-      "points": 5,
       "is_new": true
     },
     {
@@ -101,8 +86,15 @@
       "is_new": true
     },
     {
+      "name": "우리은행",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261208_2612_1520",
+      "points": 2,
+      "is_new": true
+    },
+    {
       "name": "쇼핑라이브 적립",
-      "note": "링크 이동 후 적립, 글 쓰는 시점에 방송 미리 보기 1원 적립 13건",
+      "note": "링크 이동 후 적립, 글 쓰는 시점에 방송 미리 보기 1원 적립 18건",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074",
       "points": 1,
       "is_new": true
@@ -110,35 +102,42 @@
     {
       "name": "Npay 혜택",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261208",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261209",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "Npay 대출",
+      "name": "Npay 네이버 현대카드 Ed.",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_261208",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_hd_ed3_261209",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "Npay 연말정산",
+      "name": "Npay 주택담보대출",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_pension_261208",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261209",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "밸런스온",
+      "name": "진주햄",
       "note": "",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1108827",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1002667",
+      "points": 1,
+      "is_new": true
+    },
+    {
+      "name": "덴프스",
+      "note": "",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1155883",
       "points": 1,
       "is_new": true
     },
     {
       "name": "쇼핑라이브",
       "note": "링크 이동 후 1원 적립",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1244252",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1284629",
       "points": 1,
       "is_new": true
     },
@@ -290,6 +289,13 @@
       "is_new": false
     },
     {
+      "name": "렉서스",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261208_1816",
+      "points": 10,
+      "is_new": false
+    },
+    {
       "name": "삼성생명",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120707_2612_1638",
@@ -343,6 +349,13 @@
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261201_2612_1603",
       "points": 2,
+      "is_new": false
+    },
+    {
+      "name": "밸런스온",
+      "note": "",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1108827",
+      "points": 1,
       "is_new": false
     },
     {
