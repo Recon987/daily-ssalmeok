@@ -3,14 +3,6 @@
   "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
   "events": [
     {
-      "name": "분리배출 올바로 알기 퀴즈 이벤트 (11월)",
-      "host": "부산광역시 연제구",
-      "prize": "문화상품권",
-      "deadline": "2026-12-09",
-      "announce": "연제구 공고",
-      "url": "https://form.naver.com/response/FK6PWxCVmrW"
-    },
-    {
       "name": "청정하남 12월 독자퀴즈",
       "host": "하남시",
       "prize": "기프티콘 추첨 (인원 미정)",
@@ -113,7 +105,24 @@
       "deadline": "2026-12-18",
       "announce": "개별 연락",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform"
+    },
+    {
+      "name": "광업 슬로건 공모전 (광업의 미래를 말하다!) — 슬로건 창작 응모 (\"손안의 미래, 땅속의 힘! 안전하게 잇는 우리 광업\")",
+      "host": "한국광해광업공단(KOMIR)",
+      "prize": "25만원 상당 커피 쿠폰 총 8명(최우수 1·우수 2·장려 5)",
+      "deadline": "2026-12-18",
+      "announce": "미정",
+      "url": "https://forms.gle/nQjUfuaoMR8BgTQbA"
     }
   ],
-  "expired": []
+  "expired": [
+    {
+      "name": "분리배출 올바로 알기 퀴즈 이벤트 (11월)",
+      "host": "부산광역시 연제구",
+      "prize": "문화상품권",
+      "deadline": "2026-12-09",
+      "announce": "연제구 공고",
+      "url": "https://form.naver.com/response/FK6PWxCVmrW"
+    }
+  ]
 }
