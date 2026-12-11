@@ -1,14 +1,18 @@
 {
-  "date": "2026-12-10",
-  "date_label": "12월 10일",
-  "generated_at": "2026-12-10T09:03:16+09:00",
-  "generated_at_kst": "2026-12-10 09:03 KST",
+  "date": "2026-12-11",
+  "date_label": "12월 11일",
+  "generated_at": "2026-12-11T09:08:22+09:00",
+  "generated_at_kst": "2026-12-11 09:08 KST",
   "source": "https://appchicken.co.kr/naverpay",
-  "source_updated": "2026년 12월 10일 02:04 기준",
-  "total_links": 89,
-  "item_count": 88,
-  "excluded_count": 1,
+  "source_updated": "2026년 12월 11일 02:04 기준",
+  "total_links": 88,
+  "item_count": 86,
+  "excluded_count": 2,
   "excluded": [
+    {
+      "name": "플러스클로버 인스타그램 팔로우",
+      "reason": "인스타"
+    },
     {
       "name": "단꿈e 유튜브 구독",
       "reason": "유튜브"
@@ -16,107 +20,9 @@
   ],
   "items": [
     {
-      "name": "Windows11",
+      "name": "삼성화재",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121016_2612_1245",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "뉴트리원",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121002_2612_1034",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "덴프스",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121003_2612_1034",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "폴라로이스 스토어",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121014_2612_1041",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "종근당",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121015_2612_1237",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "네스프레소",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121012_2612_1844",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "입생로랑 뷰티",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121013_2612_1231",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "메디큐브",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121010_2612_1124",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "종근당건강",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121011_2612_1751",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "리드볼트",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121008_2612_1721",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "정관장",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121009_2612_1715",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "지누스",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121006_2612_1038",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "CJ제일제당",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121007_2612_1435",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "센트룸",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121004_2612_1726",
-      "points": 15,
-      "is_new": true
-    },
-    {
-      "name": "드시모네",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121005_2612_1037",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121104_2612_1218",
       "points": 15,
       "is_new": true
     },
@@ -131,13 +37,6 @@
       "name": "파파존스",
       "note": "이벤트 기간 내17시 오픈",
       "url": "https://insurance.pay.naver.com/?inflow=point_category",
-      "points": 12,
-      "is_new": true
-    },
-    {
-      "name": "종근당",
-      "note": "",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1154893",
       "points": 12,
       "is_new": true
     },
@@ -157,7 +56,7 @@
     },
     {
       "name": "파파존스",
-      "note": "이벤트 기간 내 11시 or17시오픈",
+      "note": "이벤트 기간 내17시 or 19시오픈",
       "url": "https://ofw.adison.co/u/naverpay/ads/1274912",
       "points": 12,
       "is_new": true
@@ -170,30 +69,30 @@
       "is_new": true
     },
     {
-      "name": "드시모네",
+      "name": "네이버 캘린더",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261210_1603",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261211_1513",
       "points": 10,
       "is_new": true
     },
     {
-      "name": "드시모네",
+      "name": "네이버 캘린더",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261210_1605",
-      "points": 5,
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261211_1777",
+      "points": 10,
       "is_new": true
     },
     {
-      "name": "드시모네",
+      "name": "벤츠",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261210_1655",
-      "points": 5,
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261211_1809",
+      "points": 10,
       "is_new": true
     },
     {
-      "name": "네이버예약",
+      "name": "선플을 응원해",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026112401_2612_1210",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120110_2612_1211",
       "points": 5,
       "is_new": true
     },
@@ -213,7 +112,7 @@
     },
     {
       "name": "쇼핑라이브 적립",
-      "note": "링크 이동 후 적립, 글 쓰는 시점에 방송 미리 보기 1원 적립 23건",
+      "note": "링크 이동 후 적립, 글 쓰는 시점에 방송 미리 보기 1원 적립 7건",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074",
       "points": 1,
       "is_new": true
@@ -221,28 +120,28 @@
     {
       "name": "Npay 혜택",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261210",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261211",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "Npay SK에너지",
+      "name": "Npay 머니카드",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_skoil_261210",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycard_261211",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "Npay 신용점수",
+      "name": "Npay 주택담보대출",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_score2_261210",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261211",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "쇼핑라이브",
-      "note": "링크 이동 후 1원 적립",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1284629",
+      "name": "뉴트리코어",
+      "note": "",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1291002",
       "points": 1,
       "is_new": true
     },
@@ -265,6 +164,111 @@
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=130133_261101_tjsxor_1200",
       "points": 20,
+      "is_new": false
+    },
+    {
+      "name": "뉴트리원",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121002_2612_1034",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "덴프스",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121003_2612_1034",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "센트룸",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121004_2612_1726",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "드시모네",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121005_2612_1037",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "지누스",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121006_2612_1038",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "CJ제일제당",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121007_2612_1435",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "리드볼트",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121008_2612_1721",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "정관장",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121009_2612_1715",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "메디큐브",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121010_2612_1124",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "종근당건강",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121011_2612_1751",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "네스프레소",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121012_2612_1844",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "입생로랑 뷰티",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121013_2612_1231",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "폴라로이스 스토어",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121014_2612_1041",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "종근당",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121015_2612_1237",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "Windows11",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121016_2612_1245",
+      "points": 15,
       "is_new": false
     },
     {
@@ -366,13 +370,6 @@
       "is_new": false
     },
     {
-      "name": "제주은행",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120109_2612_1639",
-      "points": 15,
-      "is_new": false
-    },
-    {
       "name": "선플을 응원해",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120110_2612_1409",
@@ -404,13 +401,6 @@
       "name": "삼성생명",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120707_2612_1638",
-      "points": 2,
-      "is_new": false
-    },
-    {
-      "name": "부동산 토론",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261112_2611_1454",
       "points": 2,
       "is_new": false
     },
