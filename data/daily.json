@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "date_label": "12월 12일",
-  "generated_at": "2026-12-12T09:02:22+09:00",
-  "generated_at_kst": "2026-12-12 09:02 KST",
+  "generated_at": "2026-12-12T22:44:34+09:00",
+  "generated_at_kst": "2026-12-12 22:44 KST",
   "source": "https://appchicken.co.kr/naverpay",
   "source_updated": "2026년 12월 12일 02:09 기준",
   "total_links": 89,
@@ -11,11 +11,13 @@
   "excluded": [
     {
       "name": "플러스클로버 인스타그램 팔로우",
-      "reason": "인스타"
+      "reason": "인스타",
+      "excluded_reason": "SNS 조건 포함 (인스타)"
     },
     {
       "name": "단꿈e 유튜브 구독",
-      "reason": "유튜브"
+      "reason": "유튜브",
+      "excluded_reason": "SNS 조건 포함 (유튜브)"
     }
   ],
   "items": [
@@ -24,609 +26,1566 @@
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121201_2612_03_1053",
       "points": 15,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "모두투어",
       "note": "이벤트 기간 내08시 오픈",
       "url": "https://ofw.adison.co/u/naverpay/ads/730013",
       "points": 12,
-      "is_new": true
-    },
-    {
-      "name": "모두투어",
-      "note": "이벤트 기간 내08시 오픈",
-      "url": "https://insurance.pay.naver.com/?inflow=point_category",
-      "points": 12,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": "2026-12-12T08:00:00+09:00",
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "SK Telecom T 로밍",
       "note": "이벤트 기간 내자정오픈, 마감 빠름",
       "url": "https://ofw.adison.co/u/naverpay/ads/1284617",
       "points": 12,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": "2026-12-12T00:00:00+09:00",
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "모두투어",
       "note": "이벤트 기간 내08시오픈",
       "url": "https://ofw.adison.co/u/naverpay/ads/1287751",
       "points": 12,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": "2026-12-12T08:00:00+09:00",
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "파파존스",
       "note": "이벤트 기간 내17시 or 19시오픈, 12/11일자로 종료된 듯",
       "url": "https://ofw.adison.co/u/naverpay/ads/1274912",
       "points": 12,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": "2026-12-12T17:00:00+09:00",
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "결제홈 하단 위아래 스크롤 15초 보기",
       "note": "부계정 가능, 계정당 월 5회까지 적립",
       "url": "https://new-m.pay.naver.com/historybenefit/home",
       "points": 10,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 우리체크카드",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1043",
       "points": 10,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 우리체크카드",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1077",
       "points": 10,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "아우디",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261212_1650",
       "points": 10,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 여기 누르면",
       "note": "모바일 혹은 모바일웹에서 화면 중앙 약간 아래 적립 버튼 클릭(안 뜨는 계정도 있음)",
       "url": "https://home.pay.naver.com/?from=main_pay_icon",
       "points": 3,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 여기 누르면",
       "note": "모바일 혹은 모바일웹에서 화면 중앙 약간 아래 적립 버튼 클릭(안 뜨는 계정도 있음)",
       "url": "https://home.pay.naver.com/?from=pay_main",
       "points": 3,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "쇼핑라이브 적립",
       "note": "링크 이동 후 적립, 글 쓰는 시점에 방송 미리 보기 1원 적립 0건",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074",
       "points": 1,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 혜택",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261212",
       "points": 1,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 신용점수",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_score2_261212",
       "points": 1,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 해외QR결제 일본",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261212",
       "points": 1,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "랜덤 포인트 3회에서 최대 6회 받기",
       "note": "우측 N클릭 녹색 버튼 있는3군데에서 최대 6군데 참여, 부계정 가능",
       "url": "https://point.pay.naver.com/main?category=quickreward",
       "points": 0,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "마이펫 키우기",
       "note": "",
       "url": "https://new-m.pay.naver.com/public/sharing/paypet",
       "points": 0,
-      "is_new": true
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "네이버페이 혜택 동의",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=130133_261101_tjsxor_1200",
       "points": 20,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "HIGHEND 홀리데이",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121001_2612_1543",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "삼성화재",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121104_2612_1218",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "뉴트리원",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121002_2612_1034",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "덴프스",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121003_2612_1034",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "센트룸",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121004_2612_1726",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "드시모네",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121005_2612_1037",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "지누스",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121006_2612_1038",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "CJ제일제당",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121007_2612_1435",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "리드볼트",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121008_2612_1721",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "정관장",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121009_2612_1715",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "메디큐브",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121010_2612_1124",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "종근당건강",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121011_2612_1751",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "네스프레소",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121012_2612_1844",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "입생로랑 뷰티",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121013_2612_1231",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "폴라로이스 스토어",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121014_2612_1041",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "종근당",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121015_2612_1237",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Windows11",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121016_2612_1245",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "카누 바리스타",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120701_2612_1111",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "르노코리아",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120702_2612_1850",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "메가스터디교육 엘리하이",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120703_2612_1521",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "DB손해보험",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120704_2611_1112",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "우리WON뱅킹",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120705_2612_1628",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay 우리체크카드",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120706_2612_1500",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "삼성생명",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120707_2612_1628",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "네이버 슈퍼적립",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120501_2612_1827",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "네플스 적립챌린지",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120401_2612_1527",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "네이버 캘린더",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120107_2612_1437",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "고향사랑기부제 위기브",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120101_2612_1216",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "Npay biz 신한통장",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120106_2612_1443",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "컬리N마트",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120108_2612_1753",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "선플을 응원해",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120110_2612_1409",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "네이버예약",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026112401_2611_1250",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "키움증권",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026112305_2612_1117",
       "points": 15,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "벤츠",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261211_1809",
       "points": 10,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "렉서스",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261208_1816",
       "points": 10,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "삼성생명",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120707_2612_1638",
       "points": 2,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "키움증권",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261001_2610_1439",
       "points": 2,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "한국투자증권",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261201_2612_1211",
       "points": 2,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "대신증권",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261201_2612_1217",
       "points": 2,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "신한투자증권",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261201_2612_1538",
       "points": 2,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "KB증권",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261201_2612_1547",
       "points": 2,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "미래에셋증권",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261201_2612_1603",
       "points": 2,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "뉴트리코어",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1291002",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "매일유업",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/997882",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "사세",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1057680",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "밸런스온",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1108827",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "안국건강",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/995930",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "메디힐",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1106850",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "동국제약 생활건강",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1032860",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "동국제약 센텔리안24",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1032840",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "맥심",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1170867",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "피죤",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/997908",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "솔가",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1051540",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "셀렉스",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1015621",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "코카콜라",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1016480",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "빙그레 건강tft",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1056266",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "뉴트리원",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1064345",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "CJ웰케어",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1149069",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "종근당",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1118057",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "평창수",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1273823",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "바나코",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1271775",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "알디콤",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1266998",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "센스맘",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1066550",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "더퀴르",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1221703",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "피카몰",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1015617",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "생활공작소",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1016675",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "카누",
       "note": "",
       "url": "https://ofw.adison.co/u/naverpay/ads/1255537",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "가장 빠른 즉시적립 혜택 보기",
       "note": "매일 오전 10시 리셋",
       "url": "https://ofw.adison.co/u/naverpay/ads/67823",
       "points": 1,
-      "is_new": false
+      "is_new": false,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": null,
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "모두투어",
+      "note": "이벤트 기간 내08시 오픈",
+      "url": "https://insurance.pay.naver.com/?inflow=point_category",
+      "points": 12,
+      "is_new": true,
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "open_at": "2026-12-12T08:00:00+09:00",
+      "expires_at": null,
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": true,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ]
 }

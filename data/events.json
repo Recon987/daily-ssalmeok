@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-12",
   "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
   "events": [
     {
@@ -8,7 +8,16 @@
       "prize": "기프티콘 추첨 (인원 미정)",
       "deadline": "2026-12-12",
       "announce": "하남시 공고",
-      "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366"
+      "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026 정부 디지털 소통 활동 온라인 평가",
@@ -16,7 +25,16 @@
       "prize": "디지털 온누리상품권 3만원(50명) · 커피(450명)",
       "deadline": "2026-12-13",
       "announce": "2026-12-17",
-      "url": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7"
+      "url": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "식품이력퀴즈 이벤트 — 이력제품 찾아보자",
@@ -24,7 +42,16 @@
       "prize": "아이스 아메리카노 쿠폰(100명)",
       "deadline": "2026-12-14",
       "announce": "2026-12-18",
-      "url": "https://naver.me/F93CBfZg"
+      "url": "https://naver.me/F93CBfZg",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026 쌀력고사 | 듣기평가 이벤트 (4문항)",
@@ -32,7 +59,16 @@
       "prize": "네이버페이 포인트 5,000원권 (1,000명)",
       "deadline": "2026-12-14",
       "announce": "2026-12-17",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "퀴즈풀고 맥북받자! 에너지정책소통센터 홍보캠페인",
@@ -40,7 +76,16 @@
       "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명 (총 313명)",
       "deadline": "2026-12-17",
       "announce": "2026-12-18",
-      "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A"
+      "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "쉽게 배우는 사회연대경제 공익캠페인 — 능력고사 (5문항)",
@@ -48,7 +93,16 @@
       "prize": "BBQ치킨·도미노피자·BHC 각 20명, 투썸·이디야 아메리카노 각 100명, 메가커피 5천원권 100명 (총 360명)",
       "deadline": "2026-12-20",
       "announce": "2026-12-24",
-      "url": "https://campaign.daum-kg.net/2026sse/"
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "방송통계포털 12월 OX 퀴즈",
@@ -56,7 +110,16 @@
       "prize": "커피 기프티콘 200명 (그 외 상품권·치킨)",
       "deadline": "2026-12-21",
       "announce": "2026-12-23",
-      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html"
+      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 행복원주 12월 제564호 독자퀴즈",
@@ -64,7 +127,16 @@
       "prize": "온누리상품권 (소정, 인원 미정)",
       "deadline": "2026-12-25",
       "announce": "2027-01-01경",
-      "url": "https://www.wonju.go.kr/media/selectQuiz.do?key=771&quizNo=130&pageIndex=1"
+      "url": "https://www.wonju.go.kr/media/selectQuiz.do?key=771&quizNo=130&pageIndex=1",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "「서울, 모두를 위한 기본교육」 EVENT01 서울교육비전 집중탐사",
@@ -72,7 +144,16 @@
       "prize": "BHC 후라이드콤보+콜라 15명 · 메가MGC커피 딸콩 세트 150명",
       "deadline": "2026-12-31",
       "announce": "2027-01-08 11:00",
-      "url": "https://campaign.daum-kg.net/edu4all/"
+      "url": "https://campaign.daum-kg.net/edu4all/",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "〈내 곁에 국민연금〉 2026년 하반기호 OX 퀴즈 (정답: O·O·O — 생애 첫 연금보험료 1개월 지원 / 군복무 크레딧 복무기간 전체 / 치매안심 재산관리서비스)",
@@ -80,7 +161,16 @@
       "prize": "편의점 기프티콘 (15명)",
       "deadline": "2026-12-25",
       "announce": "개별 연락",
-      "url": "https://form.naver.com/response/GPydxAZDVPH"
+      "url": "https://form.naver.com/response/GPydxAZDVPH",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "〈내 곁에 국민연금〉 2026년 하반기호 초성 퀴즈 (정답: 치매안심재산관리서비스)",
@@ -88,7 +178,16 @@
       "prize": "커피 기프티콘 (15명)",
       "deadline": "2026-12-25",
       "announce": "개별 연락",
-      "url": "https://form.naver.com/response/85CTF0wqK8r"
+      "url": "https://form.naver.com/response/85CTF0wqK8r",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "웹진 〈장애인과 일터〉 2026년 12월 초성퀴즈 (정답: 실질적 평등)",
@@ -96,7 +195,16 @@
       "prize": "음료 기프티콘 (10명)",
       "deadline": "2026-12-21",
       "announce": "개별 연락",
-      "url": "https://form.naver.com/response/5ICuoJLc9MS"
+      "url": "https://form.naver.com/response/5ICuoJLc9MS",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "광업인의 날 제정기념 도전! 광업 골든벨 퀴즈 (5문항 100/100 — 정답 1.O 2.X 3.석회석 4.핵심광물 5.광업법)",
@@ -104,7 +212,16 @@
       "prize": "1만원 상당 커피쿠폰 (다득점자 중 25명 추첨)",
       "deadline": "2026-12-18",
       "announce": "개별 연락",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "광업 슬로건 공모전 (광업의 미래를 말하다!) — 슬로건 창작 응모 (\"손안의 미래, 땅속의 힘! 안전하게 잇는 우리 광업\")",
@@ -112,7 +229,16 @@
       "prize": "25만원 상당 커피 쿠폰 총 8명(최우수 1·우수 2·장려 5)",
       "deadline": "2026-12-18",
       "announce": "미정",
-      "url": "https://forms.gle/nQjUfuaoMR8BgTQbA"
+      "url": "https://forms.gle/nQjUfuaoMR8BgTQbA",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026 소통채널 만족도 조사 (58문항·10페이지)",
@@ -120,7 +246,16 @@
       "prize": "네이버페이 포인트 1만원권 550명",
       "deadline": "2026-12-13",
       "announce": "2026-12-15",
-      "url": "https://form.naver.com/response/AOMyFsxvyFC"
+      "url": "https://form.naver.com/response/AOMyFsxvyFC",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사 (퀴즈 2~8번 정답자 우선 추첨)",
@@ -128,7 +263,16 @@
       "prize": "CU 모바일 상품권 200명",
       "deadline": "2026-12-15",
       "announce": "2026-12-22",
-      "url": "https://naver.me/G9UdOfl4"
+      "url": "https://naver.me/G9UdOfl4",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "발명특허웹진 Vol499 OX 퀴즈 (정답: X — 도마뱀붙이는 접착제가 아니라 미세구조로 붙는다)",
@@ -136,7 +280,16 @@
       "prize": "신세계상품권 1만원 모바일쿠폰 4명",
       "deadline": "2026-12-15",
       "announce": "500호 웹진 게재",
-      "url": "http://webzine.kipa.org/web/vol499/index.php?idx=7"
+      "url": "http://webzine.kipa.org/web/vol499/index.php?idx=7",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 (구글폼 5단계)",
@@ -144,7 +297,16 @@
       "prize": "아이스크림 1만원권 3명(우수 의견)·편의점 5천원권 100명",
       "deadline": "2026-12-16",
       "announce": "12월 중 홈페이지 공지",
-      "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28"
+      "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 한국장애인개발원 인지도 설문조사 이벤트 (13문항)",
@@ -152,7 +314,16 @@
       "prize": "배달의민족 상품권 1만원권 50명",
       "deadline": "2026-12-14",
       "announce": "2026-12 중 개별 발송",
-      "url": "https://naver.me/FyArQCoP"
+      "url": "https://naver.me/FyArQCoP",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 홍보사업 이용자 만족도 조사 (5페이지)",
@@ -160,7 +331,16 @@
       "prize": "다이소 상품권 1만원권 30명",
       "deadline": "2026-12-16",
       "announce": "2026-12-17",
-      "url": "https://forms.gle/EiS1epCPqDjBZTo2A"
+      "url": "https://forms.gle/EiS1epCPqDjBZTo2A",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "AI 민주정부 OX 퀴즈 (6문항 완주 — 1.X 2.X 3.X 4.O 5.O(정답X) 6.X)",
@@ -168,7 +348,16 @@
       "prize": "네이버페이 상품권 1만원 30명",
       "deadline": "2026-12-15",
       "announce": "2026-12-16",
-      "url": "https://smore.im/quiz/8VVNx5CyYO"
+      "url": "https://smore.im/quiz/8VVNx5CyYO",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026 대한민국 펀드대상 혁신ETF 수상 기념 퀴즈 (정답 ① 1Q 코스닥150채권혼합50액티브)",
@@ -176,7 +365,16 @@
       "prize": "커피 기프티콘 200명",
       "deadline": "2026-12-18",
       "announce": "2027-01-08",
-      "url": "https://form.naver.com/response/A6zFJ0uUTg3"
+      "url": "https://form.naver.com/response/A6zFJ0uUTg3",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "보훈공단 핵심가치 초성 퀴즈 (정답: 존경과 예우)",
@@ -184,7 +382,16 @@
       "prize": "커피 기프티콘 20명",
       "deadline": "2026-12-18",
       "announce": "2026-12-22",
-      "url": "https://form.naver.com/response/aAoXQowT89"
+      "url": "https://form.naver.com/response/aAoXQowT89",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 12월 재정퀴즈 (정답: 3. 2030년 — 유보통합 완성 시점)",
@@ -192,7 +399,16 @@
       "prize": "모바일 커피쿠폰 30명",
       "deadline": "2026-12-31",
       "announce": "2027-01 중",
-      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020"
+      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "TS매거진 겨울호 '오늘도 무사고' 안전수칙 퀴즈 (정답: 과속·횡단·마트·휴식·벨트·점검)",
@@ -200,7 +416,16 @@
       "prize": "여행 편의용품 등",
       "deadline": "2026-12-31",
       "announce": "미정",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사 (12문항)",
@@ -208,7 +433,16 @@
       "prize": "커피 기프티콘 100명",
       "deadline": "2026-12-14",
       "announce": "2026-12-16",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "올해의 10대 과학기술 뉴스 (2026) 투표 (R&D 7건·이슈 3건)",
@@ -216,7 +450,16 @@
       "prize": "커피 기프티콘 259명",
       "deadline": "2026-12-14",
       "announce": "2026-12-15(선정결과·추첨결과 공지)",
-      "url": "https://10news.kofst.or.kr/vote/vote.asp"
+      "url": "https://10news.kofst.or.kr/vote/vote.asp",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "국립경국대학교 의과대학 신설 기념 퀴즈 (정답: 국립경국대학교)",
@@ -224,7 +467,16 @@
       "prize": "아이패드 에어 1명·스위치2 1명·도미노·BHC·스타벅스 총 240명",
       "deadline": "2026-12-14",
       "announce": "2026-12-22",
-      "url": "https://onlinepage.co.kr/2026_gknu_medical/"
+      "url": "https://onlinepage.co.kr/2026_gknu_medical/",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 누리빛 이용현황 조사 (15문항·3페이지)",
@@ -232,7 +484,16 @@
       "prize": "1만원 상당 기프티콘(인원 미정)",
       "deadline": "2026-12-14",
       "announce": "미정",
-      "url": "https://naver.me/xM5pSCcl"
+      "url": "https://naver.me/xM5pSCcl",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT (11:1x 제출)",
@@ -240,7 +501,16 @@
       "prize": "네이버페이 포인트 1만원권 100명",
       "deadline": "2026-12-15",
       "announce": "2026-12-16",
-      "url": "https://form.naver.com/response/J6X1JvxcA6"
+      "url": "https://form.naver.com/response/J6X1JvxcA6",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 제주문화예술종합포털 '제주인놀다' 이용자 만족도 조사 (11:2x 제출)",
@@ -248,7 +518,16 @@
       "prize": "CU 모바일 금액권 5,000원권 선착순 400명",
       "deadline": "2026-12-23",
       "announce": "선착순(별도 발표 없음)",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "교육부 공익캠페인 「청년의 오늘이 더 빛날 수 있도록」 (청년정책 1가지 확인 후 참여, 11:3x 접수)",
@@ -256,7 +535,16 @@
       "prize": "투썸플레이스 아메리카노 100명",
       "deadline": "2026-12-27",
       "announce": "2026-12-31",
-      "url": "https://campaign.daum-kg.net/shineyouth/"
+      "url": "https://campaign.daum-kg.net/shineyouth/",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026 사이언스올 새해 인사말 어드벤트 EVENT (정답: 별 / 무지개, 11:5x 제출)",
@@ -264,7 +552,16 @@
       "prize": "투썸플레이스 케이크+아메리카노 세트 기프티콘 100명",
       "deadline": "2026-12-31",
       "announce": "미정",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "[사이언스올] 이용 만족도 조사 EVENT (성인용, 12:1x 제출)",
@@ -272,7 +569,16 @@
       "prize": "네이버페이 상품권 2만원 10명·5천원 200명 (총 210명)",
       "deadline": "2026-12-13",
       "announce": "2026-12-16",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "풍수해·지진재해보험 OX 퀴즈 (5문항, 정답 X·O·O·X·O)",
@@ -280,7 +586,16 @@
       "prize": "편의점 상품권 5,000원권 (1,000명)",
       "deadline": "2026-12-12",
       "announce": "2026-12-18",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 시민이 뽑은 안양시 10대 뉴스 투표 (18개 중 10개 선택)",
@@ -288,7 +603,16 @@
       "prize": "메가커피 기프티콘 (50명)",
       "deadline": "2026-12-13",
       "announce": "2026-12 중 발송",
-      "url": "https://form.naver.com/response/E81AltezcIg"
+      "url": "https://form.naver.com/response/E81AltezcIg",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사 (닉네임 `recon9873430`)",
@@ -296,7 +620,16 @@
       "prize": "모바일 기프티콘 (50명)",
       "deadline": "2026-12-13",
       "announce": "2026-12-23",
-      "url": "https://form.naver.com/response/AzVRgpv7cus"
+      "url": "https://form.naver.com/response/AzVRgpv7cus",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "〈모두의 카드〉 정책 홍보 캠페인 설문조사",
@@ -304,7 +637,16 @@
       "prize": "백화점 3만원권 5명·치킨 10명·커피 85명 (100명)",
       "deadline": "2026-12-13",
       "announce": "2026-12-18",
-      "url": "https://form.naver.com/response/8dZF4fC3RY0"
+      "url": "https://form.naver.com/response/8dZF4fC3RY0",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "북항 재개발사업 국민체감도 설문조사 (22문항)",
@@ -312,7 +654,16 @@
       "prize": "커피 쿠폰 (50명)",
       "deadline": "2026-12-13",
       "announce": "공고 없음",
-      "url": "https://form.naver.com/response/4Jz7MccI3Pr"
+      "url": "https://form.naver.com/response/4Jz7MccI3Pr",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026년도 사학연금 홍보성과측정 종합 설문조사 (일반국민 구분)",
@@ -320,7 +671,16 @@
       "prize": "투썸 아이스 아메리카노R (300명)",
       "deadline": "2026-12-16",
       "announce": "2026-12-22",
-      "url": "https://forms.gle/q7399PDVAKc5PD7v6"
+      "url": "https://forms.gle/q7399PDVAKc5PD7v6",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "2026 충남문화포털 이용자 만족도 조사 및 경품 이벤트",
@@ -328,7 +688,16 @@
       "prize": "투썸플레이스 아메리카노R (460명)",
       "deadline": "2026-12-13",
       "announce": "2026-12-15",
-      "url": "https://forms.gle/1GY2c93x1FhA7T7d6"
+      "url": "https://forms.gle/1GY2c93x1FhA7T7d6",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "[TIME 액티브 ETF] 연금 투자 고민·연금 AGENT 이벤트 (질문 응모)",
@@ -336,7 +705,16 @@
       "prize": "투썸 따뜻한 아메리카노R (200명)",
       "deadline": "2026-12-15",
       "announce": "2026-12-28",
-      "url": "https://forms.gle/jsUQuu1idkzYGz3A8"
+      "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     },
     {
       "name": "인천항만공사 홈페이지 이용자 만족도 조사 (20문항, 4개 사이트 중 대표홈페이지)",
@@ -344,7 +722,16 @@
       "prize": "아메리카노 기프티콘 (200명)",
       "deadline": "2026-12-13",
       "announce": "2026-12-17",
-      "url": "https://srv.sthp.kr/survey/20260453/"
+      "url": "https://srv.sthp.kr/survey/20260453/",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
