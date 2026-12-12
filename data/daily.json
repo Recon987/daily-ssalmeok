@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-11",
-  "date_label": "12월 11일",
-  "generated_at": "2026-12-11T09:08:22+09:00",
-  "generated_at_kst": "2026-12-11 09:08 KST",
+  "date": "2026-12-12",
+  "date_label": "12월 12일",
+  "generated_at": "2026-12-12T09:02:22+09:00",
+  "generated_at_kst": "2026-12-12 09:02 KST",
   "source": "https://appchicken.co.kr/naverpay",
-  "source_updated": "2026년 12월 11일 02:04 기준",
-  "total_links": 88,
-  "item_count": 86,
+  "source_updated": "2026년 12월 12일 02:09 기준",
+  "total_links": 89,
+  "item_count": 87,
   "excluded_count": 2,
   "excluded": [
     {
@@ -20,29 +20,29 @@
   ],
   "items": [
     {
-      "name": "삼성화재",
+      "name": "KB손해보험",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121104_2612_1218",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121201_2612_03_1053",
       "points": 15,
       "is_new": true
     },
     {
-      "name": "파파존스",
-      "note": "이벤트 기간 내17시 오픈",
+      "name": "모두투어",
+      "note": "이벤트 기간 내08시 오픈",
       "url": "https://ofw.adison.co/u/naverpay/ads/730013",
       "points": 12,
       "is_new": true
     },
     {
-      "name": "파파존스",
-      "note": "이벤트 기간 내17시 오픈",
+      "name": "모두투어",
+      "note": "이벤트 기간 내08시 오픈",
       "url": "https://insurance.pay.naver.com/?inflow=point_category",
       "points": 12,
       "is_new": true
     },
     {
       "name": "SK Telecom T 로밍",
-      "note": "이벤트 기간 내자정오픈",
+      "note": "이벤트 기간 내자정오픈, 마감 빠름",
       "url": "https://ofw.adison.co/u/naverpay/ads/1284617",
       "points": 12,
       "is_new": true
@@ -56,7 +56,7 @@
     },
     {
       "name": "파파존스",
-      "note": "이벤트 기간 내17시 or 19시오픈",
+      "note": "이벤트 기간 내17시 or 19시오픈, 12/11일자로 종료된 듯",
       "url": "https://ofw.adison.co/u/naverpay/ads/1274912",
       "points": 12,
       "is_new": true
@@ -69,31 +69,24 @@
       "is_new": true
     },
     {
-      "name": "네이버 캘린더",
+      "name": "Npay 우리체크카드",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261211_1513",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1043",
       "points": 10,
       "is_new": true
     },
     {
-      "name": "네이버 캘린더",
+      "name": "Npay 우리체크카드",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261211_1777",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1077",
       "points": 10,
       "is_new": true
     },
     {
-      "name": "벤츠",
+      "name": "아우디",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261211_1809",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261212_1650",
       "points": 10,
-      "is_new": true
-    },
-    {
-      "name": "선플을 응원해",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120110_2612_1211",
-      "points": 5,
       "is_new": true
     },
     {
@@ -112,7 +105,7 @@
     },
     {
       "name": "쇼핑라이브 적립",
-      "note": "링크 이동 후 적립, 글 쓰는 시점에 방송 미리 보기 1원 적립 7건",
+      "note": "링크 이동 후 적립, 글 쓰는 시점에 방송 미리 보기 1원 적립 0건",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074",
       "points": 1,
       "is_new": true
@@ -120,28 +113,21 @@
     {
       "name": "Npay 혜택",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261211",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261212",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "Npay 머니카드",
+      "name": "Npay 신용점수",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycard_261211",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_score2_261212",
       "points": 1,
       "is_new": true
     },
     {
-      "name": "Npay 주택담보대출",
+      "name": "Npay 해외QR결제 일본",
       "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261211",
-      "points": 1,
-      "is_new": true
-    },
-    {
-      "name": "뉴트리코어",
-      "note": "",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1291002",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261212",
       "points": 1,
       "is_new": true
     },
@@ -164,6 +150,20 @@
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=130133_261101_tjsxor_1200",
       "points": 20,
+      "is_new": false
+    },
+    {
+      "name": "HIGHEND 홀리데이",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121001_2612_1543",
+      "points": 15,
+      "is_new": false
+    },
+    {
+      "name": "삼성화재",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121104_2612_1218",
+      "points": 15,
       "is_new": false
     },
     {
@@ -328,13 +328,6 @@
       "is_new": false
     },
     {
-      "name": "KB손해보험",
-      "note": "",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120502_2612_02_1711",
-      "points": 15,
-      "is_new": false
-    },
-    {
       "name": "네플스 적립챌린지",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120401_2612_1527",
@@ -391,6 +384,13 @@
       "is_new": false
     },
     {
+      "name": "벤츠",
+      "note": "",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261211_1809",
+      "points": 10,
+      "is_new": false
+    },
+    {
       "name": "렉서스",
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261208_1816",
@@ -444,6 +444,13 @@
       "note": "",
       "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261201_2612_1603",
       "points": 2,
+      "is_new": false
+    },
+    {
+      "name": "뉴트리코어",
+      "note": "",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1291002",
+      "points": 1,
       "is_new": false
     },
     {

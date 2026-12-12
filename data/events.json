@@ -131,14 +131,6 @@
       "url": "https://naver.me/G9UdOfl4"
     },
     {
-      "name": "2026년 재정경제부 정책 MVP 선정 투표 (정책 5개·지원 2개 선택)",
-      "host": "재정경제부",
-      "prize": "2만원 상당 모바일 기프티콘 100명",
-      "deadline": "2026-12-11",
-      "announce": "개별 안내",
-      "url": "https://finance.opentest.kr"
-    },
-    {
       "name": "발명특허웹진 Vol499 OX 퀴즈 (정답: X — 도마뱀붙이는 접착제가 아니라 미세구조로 붙는다)",
       "host": "한국발명진흥회",
       "prize": "신세계상품권 1만원 모바일쿠폰 4명",
@@ -153,14 +145,6 @@
       "deadline": "2026-12-16",
       "announce": "12월 중 홈페이지 공지",
       "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28"
-    },
-    {
-      "name": "통영 명품 수산물 선정 설문조사",
-      "host": "통영시",
-      "prize": "스타벅스 5,000원 교환권 100명",
-      "deadline": "2026-12-11",
-      "announce": "2026-12-23",
-      "url": "https://form.naver.com/response/JNGZ0eABOxH"
     },
     {
       "name": "2026년 한국장애인개발원 인지도 설문조사 이벤트 (13문항)",
@@ -185,14 +169,6 @@
       "deadline": "2026-12-15",
       "announce": "2026-12-16",
       "url": "https://smore.im/quiz/8VVNx5CyYO"
-    },
-    {
-      "name": "2026 안전보건웹페이지 두번째 이벤트 — 낱말 찾기 (정답: 근로자·안전보건교육·위험성평가·보호구)",
-      "host": "인천노동권익센터 산업안전팀",
-      "prize": "기프티콘 125명",
-      "deadline": "2026-12-11",
-      "announce": "2026-12-18",
-      "url": "https://form.naver.com/response/C12N5pv94qW"
     },
     {
       "name": "2026 대한민국 펀드대상 혁신ETF 수상 기념 퀴즈 (정답 ① 1Q 코스닥150채권혼합50액티브)",
@@ -323,6 +299,30 @@
       "deadline": "2026-12-10",
       "announce": "공지 없음(개별)",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A/viewform"
+    },
+    {
+      "name": "2026년 재정경제부 정책 MVP 선정 투표 (정책 5개·지원 2개 선택)",
+      "host": "재정경제부",
+      "prize": "2만원 상당 모바일 기프티콘 100명",
+      "deadline": "2026-12-11",
+      "announce": "개별 안내",
+      "url": "https://finance.opentest.kr"
+    },
+    {
+      "name": "통영 명품 수산물 선정 설문조사",
+      "host": "통영시",
+      "prize": "스타벅스 5,000원 교환권 100명",
+      "deadline": "2026-12-11",
+      "announce": "2026-12-23",
+      "url": "https://form.naver.com/response/JNGZ0eABOxH"
+    },
+    {
+      "name": "2026 안전보건웹페이지 두번째 이벤트 — 낱말 찾기 (정답: 근로자·안전보건교육·위험성평가·보호구)",
+      "host": "인천노동권익센터 산업안전팀",
+      "prize": "기프티콘 125명",
+      "deadline": "2026-12-11",
+      "announce": "2026-12-18",
+      "url": "https://form.naver.com/response/C12N5pv94qW"
     }
   ]
 }
