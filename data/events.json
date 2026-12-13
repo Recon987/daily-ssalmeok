@@ -698,6 +698,142 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026년 한국잡월드 누리집 만족도 조사 (4페이지 21문항)",
+      "host": "한국잡월드",
+      "prize": "올리브영 모바일상품권 2만원권 (30명)",
+      "deadline": "2026-12-20",
+      "announce": "2026-12-23 개별 통지",
+      "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "도민과 함께 여는 2027년 정미년, 강원특별자치도에 바란다! (도민 목소리 청취, 원주 거주로 응답)",
+      "host": "강원특별자치도",
+      "prize": "강원더몰 상품권 3만원권 22명·1만원권 15명·치킨세트 4명",
+      "deadline": "2026-12-20",
+      "announce": "경품 개별 발송",
+      "url": "https://form.naver.com/response/16Lc6DKwgBD",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "대덕라이프 2026년 12월호(263호) 십자말풀이 정답입력 (10문항 정답 제출)",
+      "host": "대전 대덕구",
+      "prize": "모바일 기프티콘 추첨(인원 미표기)",
+      "deadline": "2026-12-20",
+      "announce": "개별 문자",
+      "url": "https://form.naver.com/response/6bPFs7yGQOI",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "새만금개발공사 2026년 홈페이지 만족도 조사 (처음 방문 응답)",
+      "host": "새만금개발공사",
+      "prize": "이디야커피 아이스 아메리카노 (60명)",
+      "deadline": "2026-12-20",
+      "announce": "2026-12-23",
+      "url": "https://form.naver.com/response/JwRc40jOXhC",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "국민연금 '온에어' 새 단장 기념 초성 퀴즈 (정답: 온에어)",
+      "host": "국민연금공단",
+      "prize": "다이소 모바일 금액권 5,000원 (60명)",
+      "deadline": "2026-12-17",
+      "announce": "경품 개별 발송",
+      "url": "https://form.naver.com/response/Gnh9pnSDruM",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 경영 우수사례(Best Practice) 온라인 시민 투표 (9건 중 2건 선택)",
+      "host": "대전시설관리공단",
+      "prize": "모바일 기프티콘 (40명)",
+      "deadline": "2026-12-16",
+      "announce": "공지 없음",
+      "url": "https://form.naver.com/response/5KJcWLUo9M2",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "제7회 혁신·ESG 아이디어 공모전 시민 선호도 투표 (10건 5점 척도)",
+      "host": "시흥도시공사",
+      "prize": "시흥화폐 시루 5,000원권 (10명)",
+      "deadline": "2026-12-16",
+      "announce": "공지 없음",
+      "url": "https://form.naver.com/response/5EPzKOKYNv9",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 농지은행 인지도 및 홍보 만족도 조사 (24문항, 인지도 '전혀 모름' 응답)",
+      "host": "한국농어촌공사 농지은행",
+      "prize": "모바일 쿠폰 1만원 이내 (300명)",
+      "deadline": "2026-12-13",
+      "announce": "2026-12-14",
+      "url": "https://form.naver.com/response/7vukTIu6qqA",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
