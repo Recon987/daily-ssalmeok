@@ -3,23 +3,6 @@
   "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
   "events": [
     {
-      "name": "청정하남 12월 독자퀴즈",
-      "host": "하남시",
-      "prize": "기프티콘 추첨 (인원 미정)",
-      "deadline": "2026-12-12",
-      "announce": "하남시 공고",
-      "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026 정부 디지털 소통 활동 온라인 평가",
       "host": "문화체육관광부",
       "prize": "디지털 온누리상품권 3만원(50명) · 커피(450명)",
@@ -581,23 +564,6 @@
       }
     },
     {
-      "name": "풍수해·지진재해보험 OX 퀴즈 (5문항, 정답 X·O·O·X·O)",
-      "host": "행정안전부",
-      "prize": "편의점 상품권 5,000원권 (1,000명)",
-      "deadline": "2026-12-12",
-      "announce": "2026-12-18",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 시민이 뽑은 안양시 10대 뉴스 투표 (18개 중 10개 선택)",
       "host": "안양시",
       "prize": "메가커피 기프티콘 (50명)",
@@ -782,6 +748,40 @@
       "deadline": "2026-12-11",
       "announce": "2026-12-18",
       "url": "https://form.naver.com/response/C12N5pv94qW"
+    },
+    {
+      "name": "청정하남 12월 독자퀴즈",
+      "host": "하남시",
+      "prize": "기프티콘 추첨 (인원 미정)",
+      "deadline": "2026-12-12",
+      "announce": "하남시 공고",
+      "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "풍수해·지진재해보험 OX 퀴즈 (5문항, 정답 X·O·O·X·O)",
+      "host": "행정안전부",
+      "prize": "편의점 상품권 5,000원권 (1,000명)",
+      "deadline": "2026-12-12",
+      "announce": "2026-12-18",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ]
 }
