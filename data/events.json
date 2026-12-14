@@ -664,6 +664,57 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026년 혁신진단지수 설문조사 이벤트 (일반국민 구분·질문13 문항 완주)",
+      "host": "공무원연금공단",
+      "prize": "응답자 중 추첨 20명 × 소정의 경품",
+      "deadline": "2026-12-14",
+      "announce": "미공개",
+      "url": "https://form.naver.com/response/6kauUwSaa7k",
+      "collected_at": "2026-12-14T14:06:15+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 2차 한국원자력환경공단 누리집(홈페이지) 만족도 조사 (10페이지)",
+      "host": "한국원자력환경공단(KORAD)",
+      "prize": "투썸플레이스 아메리카노 기프티콘 100명",
+      "deadline": "2026-12-18",
+      "announce": "2026-12 중 누리집 공지",
+      "url": "https://form.naver.com/response/F4WAPuqiNFq",
+      "collected_at": "2026-12-14T14:06:15+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 12월 성인지통계 퀴즈이벤트 (정답 ① 특정직/51.7 ② O — 둘 다 근거 확인)",
+      "host": "한국여성정책연구원 성인지통계",
+      "prize": "모바일 문화상품권 30명",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-14 (매달 둘째주 목요일 공지)",
+      "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+      "collected_at": "2026-12-14T14:06:15+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
