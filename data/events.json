@@ -579,6 +579,91 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "문화누리 12월호 시민참여마당 (구글폼 4문항 — 정답 4개 모두 확인)",
+      "host": "창원문화재단",
+      "prize": "커피 기프티콘 (5명)",
+      "deadline": "2026-12-15",
+      "announce": "미정",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+      "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트 (스모어 6문항 — 결과 유형 확인)",
+      "host": "행정안전부",
+      "prize": "네이버페이 포인트 1만원 (30명)",
+      "deadline": "2026-12-15",
+      "announce": "2026-12-16",
+      "url": "https://smore.im/quiz/8Uy2HmTFsA",
+      "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 BISCO 새로고침 적극행정 우수사례 시민투표 (4건 선택)",
+      "host": "부산시설공단",
+      "prize": "커피 기프티콘 (100명)",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-17",
+      "url": "https://form.naver.com/response/5dv1vN0sTd3",
+      "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "「우리 가족 미디어 서약」 캠페인 설문조사 이벤트 (7페이지)",
+      "host": "영상물등급위원회",
+      "prize": "네이버페이 포인트 1만원 (206명)",
+      "deadline": "2026-12-18",
+      "announce": "2026-12-21",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+      "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 서울시 10대 뉴스 투표 (3건 선택: 저출생 대응·서울국제정원박람회·한강 드론라이트쇼)",
+      "host": "서울특별시·다음(DK비즈니스센터)",
+      "prize": "BBQ 황금올리브치킨+콜라 1.25L (50명)·투썸 아메리카노R (300명)",
+      "deadline": "2026-12-18",
+      "announce": "2026-12-24 11:00",
+      "url": "https://campaign.daum-kg.net/2026seoulnews/",
+      "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
