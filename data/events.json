@@ -3,40 +3,6 @@
   "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
   "events": [
     {
-      "name": "식품이력퀴즈 이벤트 — 이력제품 찾아보자",
-      "host": "식품안전정보원",
-      "prize": "아이스 아메리카노 쿠폰(100명)",
-      "deadline": "2026-12-14",
-      "announce": "2026-12-18",
-      "url": "https://naver.me/F93CBfZg",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 쌀력고사 | 듣기평가 이벤트 (4문항)",
-      "host": "한국쌀산업연합회",
-      "prize": "네이버페이 포인트 5,000원권 (1,000명)",
-      "deadline": "2026-12-14",
-      "announce": "2026-12-17",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "퀴즈풀고 맥북받자! 에너지정책소통센터 홍보캠페인",
       "host": "한국에너지정보문화재단",
       "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명 (총 313명)",
@@ -258,23 +224,6 @@
       }
     },
     {
-      "name": "2026년 한국장애인개발원 인지도 설문조사 이벤트 (13문항)",
-      "host": "한국장애인개발원",
-      "prize": "배달의민족 상품권 1만원권 50명",
-      "deadline": "2026-12-14",
-      "announce": "2026-12 중 개별 발송",
-      "url": "https://naver.me/FyArQCoP",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 홍보사업 이용자 만족도 조사 (5페이지)",
       "host": "아하!(서울시립청소년성문화센터)",
       "prize": "다이소 상품권 1만원권 30명",
@@ -366,74 +315,6 @@
       "deadline": "2026-12-31",
       "announce": "미정",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사 (12문항)",
-      "host": "한국교통안전공단",
-      "prize": "커피 기프티콘 100명",
-      "deadline": "2026-12-14",
-      "announce": "2026-12-16",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "올해의 10대 과학기술 뉴스 (2026) 투표 (R&D 7건·이슈 3건)",
-      "host": "한국과학기술단체총연합회",
-      "prize": "커피 기프티콘 259명",
-      "deadline": "2026-12-14",
-      "announce": "2026-12-15(선정결과·추첨결과 공지)",
-      "url": "https://10news.kofst.or.kr/vote/vote.asp",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "국립경국대학교 의과대학 신설 기념 퀴즈 (정답: 국립경국대학교)",
-      "host": "국립경국대학교",
-      "prize": "아이패드 에어 1명·스위치2 1명·도미노·BHC·스타벅스 총 240명",
-      "deadline": "2026-12-14",
-      "announce": "2026-12-22",
-      "url": "https://onlinepage.co.kr/2026_gknu_medical/",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 누리빛 이용현황 조사 (15문항·3페이지)",
-      "host": "전남광주통합특별시 정책기획팀 (누리빛)",
-      "prize": "1만원 상당 기프티콘(인원 미정)",
-      "deadline": "2026-12-14",
-      "announce": "미정",
-      "url": "https://naver.me/xM5pSCcl",
       "collected_at": "2026-12-12T22:44:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
@@ -656,23 +537,6 @@
       "announce": "공지 없음",
       "url": "https://form.naver.com/response/5EPzKOKYNv9",
       "collected_at": "2026-12-13T14:07:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 혁신진단지수 설문조사 이벤트 (일반국민 구분·질문13 문항 완주)",
-      "host": "공무원연금공단",
-      "prize": "응답자 중 추첨 20명 × 소정의 경품",
-      "deadline": "2026-12-14",
-      "announce": "미공개",
-      "url": "https://form.naver.com/response/6kauUwSaa7k",
-      "collected_at": "2026-12-14T14:06:15+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -961,6 +825,142 @@
       "announce": "2026-12-14",
       "url": "https://form.naver.com/response/7vukTIu6qqA",
       "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "식품이력퀴즈 이벤트 — 이력제품 찾아보자",
+      "host": "식품안전정보원",
+      "prize": "아이스 아메리카노 쿠폰(100명)",
+      "deadline": "2026-12-14",
+      "announce": "2026-12-18",
+      "url": "https://naver.me/F93CBfZg",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 쌀력고사 | 듣기평가 이벤트 (4문항)",
+      "host": "한국쌀산업연합회",
+      "prize": "네이버페이 포인트 5,000원권 (1,000명)",
+      "deadline": "2026-12-14",
+      "announce": "2026-12-17",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 한국장애인개발원 인지도 설문조사 이벤트 (13문항)",
+      "host": "한국장애인개발원",
+      "prize": "배달의민족 상품권 1만원권 50명",
+      "deadline": "2026-12-14",
+      "announce": "2026-12 중 개별 발송",
+      "url": "https://naver.me/FyArQCoP",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사 (12문항)",
+      "host": "한국교통안전공단",
+      "prize": "커피 기프티콘 100명",
+      "deadline": "2026-12-14",
+      "announce": "2026-12-16",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "올해의 10대 과학기술 뉴스 (2026) 투표 (R&D 7건·이슈 3건)",
+      "host": "한국과학기술단체총연합회",
+      "prize": "커피 기프티콘 259명",
+      "deadline": "2026-12-14",
+      "announce": "2026-12-15(선정결과·추첨결과 공지)",
+      "url": "https://10news.kofst.or.kr/vote/vote.asp",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "국립경국대학교 의과대학 신설 기념 퀴즈 (정답: 국립경국대학교)",
+      "host": "국립경국대학교",
+      "prize": "아이패드 에어 1명·스위치2 1명·도미노·BHC·스타벅스 총 240명",
+      "deadline": "2026-12-14",
+      "announce": "2026-12-22",
+      "url": "https://onlinepage.co.kr/2026_gknu_medical/",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 누리빛 이용현황 조사 (15문항·3페이지)",
+      "host": "전남광주통합특별시 정책기획팀 (누리빛)",
+      "prize": "1만원 상당 기프티콘(인원 미정)",
+      "deadline": "2026-12-14",
+      "announce": "미정",
+      "url": "https://naver.me/xM5pSCcl",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 혁신진단지수 설문조사 이벤트 (일반국민 구분·질문13 문항 완주)",
+      "host": "공무원연금공단",
+      "prize": "응답자 중 추첨 20명 × 소정의 경품",
+      "deadline": "2026-12-14",
+      "announce": "미공개",
+      "url": "https://form.naver.com/response/6kauUwSaa7k",
+      "collected_at": "2026-12-14T14:06:15+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
