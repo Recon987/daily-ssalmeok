@@ -173,40 +173,6 @@
       }
     },
     {
-      "name": "대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사 (퀴즈 2~8번 정답자 우선 추첨)",
-      "host": "보건복지부·한국장애인개발원",
-      "prize": "CU 모바일 상품권 200명",
-      "deadline": "2026-12-15",
-      "announce": "2026-12-22",
-      "url": "https://naver.me/G9UdOfl4",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "발명특허웹진 Vol499 OX 퀴즈 (정답: X — 도마뱀붙이는 접착제가 아니라 미세구조로 붙는다)",
-      "host": "한국발명진흥회",
-      "prize": "신세계상품권 1만원 모바일쿠폰 4명",
-      "deadline": "2026-12-15",
-      "announce": "500호 웹진 게재",
-      "url": "http://webzine.kipa.org/web/vol499/index.php?idx=7",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 (구글폼 5단계)",
       "host": "행정안전부",
       "prize": "아이스크림 1만원권 3명(우수 의견)·편의점 5천원권 100명",
@@ -230,23 +196,6 @@
       "deadline": "2026-12-16",
       "announce": "2026-12-17",
       "url": "https://forms.gle/EiS1epCPqDjBZTo2A",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "AI 민주정부 OX 퀴즈 (6문항 완주 — 1.X 2.X 3.X 4.O 5.O(정답X) 6.X)",
-      "host": "행정안전부",
-      "prize": "네이버페이 상품권 1만원 30명",
-      "deadline": "2026-12-15",
-      "announce": "2026-12-16",
-      "url": "https://smore.im/quiz/8VVNx5CyYO",
       "collected_at": "2026-12-12T22:44:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
@@ -326,23 +275,6 @@
       }
     },
     {
-      "name": "한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT (11:1x 제출)",
-      "host": "한국문화예술교육진흥원",
-      "prize": "네이버페이 포인트 1만원권 100명",
-      "deadline": "2026-12-15",
-      "announce": "2026-12-16",
-      "url": "https://form.naver.com/response/J6X1JvxcA6",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 제주문화예술종합포털 '제주인놀다' 이용자 만족도 조사 (11:2x 제출)",
       "host": "제주특별자치도·제주문화예술재단",
       "prize": "CU 모바일 금액권 5,000원권 선착순 400명",
@@ -400,23 +332,6 @@
       "deadline": "2026-12-16",
       "announce": "2026-12-22",
       "url": "https://forms.gle/q7399PDVAKc5PD7v6",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "[TIME 액티브 ETF] 연금 투자 고민·연금 AGENT 이벤트 (질문 응모)",
-      "host": "타임폴리오자산운용",
-      "prize": "투썸 따뜻한 아메리카노R (200명)",
-      "deadline": "2026-12-15",
-      "announce": "2026-12-28",
-      "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
       "collected_at": "2026-12-12T22:44:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
@@ -571,40 +486,6 @@
       "announce": "2027-01-14 (매달 둘째주 목요일 공지)",
       "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
       "collected_at": "2026-12-14T14:06:15+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "문화누리 12월호 시민참여마당 (구글폼 4문항 — 정답 4개 모두 확인)",
-      "host": "창원문화재단",
-      "prize": "커피 기프티콘 (5명)",
-      "deadline": "2026-12-15",
-      "announce": "미정",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
-      "collected_at": "2026-12-15T14:06:41+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트 (스모어 6문항 — 결과 유형 확인)",
-      "host": "행정안전부",
-      "prize": "네이버페이 포인트 1만원 (30명)",
-      "deadline": "2026-12-15",
-      "announce": "2026-12-16",
-      "url": "https://smore.im/quiz/8Uy2HmTFsA",
-      "collected_at": "2026-12-15T14:06:41+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -1046,6 +927,125 @@
       "announce": "미공개",
       "url": "https://form.naver.com/response/6kauUwSaa7k",
       "collected_at": "2026-12-14T14:06:15+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사 (퀴즈 2~8번 정답자 우선 추첨)",
+      "host": "보건복지부·한국장애인개발원",
+      "prize": "CU 모바일 상품권 200명",
+      "deadline": "2026-12-15",
+      "announce": "2026-12-22",
+      "url": "https://naver.me/G9UdOfl4",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "발명특허웹진 Vol499 OX 퀴즈 (정답: X — 도마뱀붙이는 접착제가 아니라 미세구조로 붙는다)",
+      "host": "한국발명진흥회",
+      "prize": "신세계상품권 1만원 모바일쿠폰 4명",
+      "deadline": "2026-12-15",
+      "announce": "500호 웹진 게재",
+      "url": "http://webzine.kipa.org/web/vol499/index.php?idx=7",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "AI 민주정부 OX 퀴즈 (6문항 완주 — 1.X 2.X 3.X 4.O 5.O(정답X) 6.X)",
+      "host": "행정안전부",
+      "prize": "네이버페이 상품권 1만원 30명",
+      "deadline": "2026-12-15",
+      "announce": "2026-12-16",
+      "url": "https://smore.im/quiz/8VVNx5CyYO",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT (11:1x 제출)",
+      "host": "한국문화예술교육진흥원",
+      "prize": "네이버페이 포인트 1만원권 100명",
+      "deadline": "2026-12-15",
+      "announce": "2026-12-16",
+      "url": "https://form.naver.com/response/J6X1JvxcA6",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "[TIME 액티브 ETF] 연금 투자 고민·연금 AGENT 이벤트 (질문 응모)",
+      "host": "타임폴리오자산운용",
+      "prize": "투썸 따뜻한 아메리카노R (200명)",
+      "deadline": "2026-12-15",
+      "announce": "2026-12-28",
+      "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "문화누리 12월호 시민참여마당 (구글폼 4문항 — 정답 4개 모두 확인)",
+      "host": "창원문화재단",
+      "prize": "커피 기프티콘 (5명)",
+      "deadline": "2026-12-15",
+      "announce": "미정",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+      "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트 (스모어 6문항 — 결과 유형 확인)",
+      "host": "행정안전부",
+      "prize": "네이버페이 포인트 1만원 (30명)",
+      "deadline": "2026-12-15",
+      "announce": "2026-12-16",
+      "url": "https://smore.im/quiz/8Uy2HmTFsA",
+      "collected_at": "2026-12-15T14:06:41+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
