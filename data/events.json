@@ -545,6 +545,74 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "기록 속 정답찾기 이벤트 및 국가기록포털 사용자 만족도 조사 (퀴즈 2문항 — 1심 징역 5년 / 자기컵, 만족도 14문항)",
+      "host": "국가기록원 국가기록포털",
+      "prize": "음료 쿠폰 1만원 (120명)",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-18",
+      "url": "https://form.naver.com/response/I9wrveCUrHM",
+      "collected_at": "2026-12-16T14:04:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "교통약자 배려문화 및 임산부 배려석 설문조사 (일반 고객 기준 5페이지)",
+      "host": "서울교통공사",
+      "prize": "올리브영 모바일 상품권 5,000원 (50명)",
+      "deadline": "2026-12-20",
+      "announce": "2026-12-30",
+      "url": "https://form.naver.com/response/ILvbAn4zlZu",
+      "collected_at": "2026-12-16T14:04:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 산업연구원 홈페이지 제2차 만족도 조사 (13문항)",
+      "host": "산업연구원(KIET)",
+      "prize": "음료권 모바일쿠폰 (50명)",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-18",
+      "url": "https://forms.gle/ioqEZmpGQUBR3Z7f8",
+      "collected_at": "2026-12-16T14:04:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "경기도의회 홈페이지 만족도 설문조사 (23문항)",
+      "host": "경기도의회",
+      "prize": "커피 기프티콘 (100명)",
+      "deadline": "2026-12-18",
+      "announce": "2026-12-30",
+      "url": "https://form.naver.com/response/JW5aCRYrKp9",
+      "collected_at": "2026-12-16T14:04:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
