@@ -173,40 +173,6 @@
       }
     },
     {
-      "name": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 (구글폼 5단계)",
-      "host": "행정안전부",
-      "prize": "아이스크림 1만원권 3명(우수 의견)·편의점 5천원권 100명",
-      "deadline": "2026-12-16",
-      "announce": "12월 중 홈페이지 공지",
-      "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 홍보사업 이용자 만족도 조사 (5페이지)",
-      "host": "아하!(서울시립청소년성문화센터)",
-      "prize": "다이소 상품권 1만원권 30명",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-17",
-      "url": "https://forms.gle/EiS1epCPqDjBZTo2A",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026 대한민국 펀드대상 혁신ETF 수상 기념 퀴즈 (정답 ① 1Q 코스닥150채권혼합50액티브)",
       "host": "하나자산운용",
       "prize": "커피 기프티콘 200명",
@@ -326,23 +292,6 @@
       }
     },
     {
-      "name": "2026년도 사학연금 홍보성과측정 종합 설문조사 (일반국민 구분)",
-      "host": "사립학교교직원연금공단",
-      "prize": "투썸 아이스 아메리카노R (300명)",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-22",
-      "url": "https://forms.gle/q7399PDVAKc5PD7v6",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 한국잡월드 누리집 만족도 조사 (4페이지 21문항)",
       "host": "한국잡월드",
       "prize": "올리브영 모바일상품권 2만원권 (30명)",
@@ -428,40 +377,6 @@
       }
     },
     {
-      "name": "2026 경영 우수사례(Best Practice) 온라인 시민 투표 (9건 중 2건 선택)",
-      "host": "대전시설관리공단",
-      "prize": "모바일 기프티콘 (40명)",
-      "deadline": "2026-12-16",
-      "announce": "공지 없음",
-      "url": "https://form.naver.com/response/5KJcWLUo9M2",
-      "collected_at": "2026-12-13T14:07:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "제7회 혁신·ESG 아이디어 공모전 시민 선호도 투표 (10건 5점 척도)",
-      "host": "시흥도시공사",
-      "prize": "시흥화폐 시루 5,000원권 (10명)",
-      "deadline": "2026-12-16",
-      "announce": "공지 없음",
-      "url": "https://form.naver.com/response/5EPzKOKYNv9",
-      "collected_at": "2026-12-13T14:07:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 2차 한국원자력환경공단 누리집(홈페이지) 만족도 조사 (10페이지)",
       "host": "한국원자력환경공단(KORAD)",
       "prize": "투썸플레이스 아메리카노 기프티콘 100명",
@@ -486,23 +401,6 @@
       "announce": "2027-01-14 (매달 둘째주 목요일 공지)",
       "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
       "collected_at": "2026-12-14T14:06:15+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 BISCO 새로고침 적극행정 우수사례 시민투표 (4건 선택)",
-      "host": "부산시설공단",
-      "prize": "커피 기프티콘 (100명)",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-17",
-      "url": "https://form.naver.com/response/5dv1vN0sTd3",
-      "collected_at": "2026-12-15T14:06:41+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -547,46 +445,12 @@
       }
     },
     {
-      "name": "기록 속 정답찾기 이벤트 및 국가기록포털 사용자 만족도 조사 (퀴즈 2문항 — 1심 징역 5년 / 자기컵, 만족도 14문항)",
-      "host": "국가기록원 국가기록포털",
-      "prize": "음료 쿠폰 1만원 (120명)",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-18",
-      "url": "https://form.naver.com/response/I9wrveCUrHM",
-      "collected_at": "2026-12-16T14:04:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "교통약자 배려문화 및 임산부 배려석 설문조사 (일반 고객 기준 5페이지)",
       "host": "서울교통공사",
       "prize": "올리브영 모바일 상품권 5,000원 (50명)",
       "deadline": "2026-12-20",
       "announce": "2026-12-30",
       "url": "https://form.naver.com/response/ILvbAn4zlZu",
-      "collected_at": "2026-12-16T14:04:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 산업연구원 홈페이지 제2차 만족도 조사 (13문항)",
-      "host": "산업연구원(KIET)",
-      "prize": "음료권 모바일쿠폰 (50명)",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-18",
-      "url": "https://forms.gle/ioqEZmpGQUBR3Z7f8",
       "collected_at": "2026-12-16T14:04:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
@@ -1114,6 +978,142 @@
       "announce": "2026-12-16",
       "url": "https://smore.im/quiz/8Uy2HmTFsA",
       "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 (구글폼 5단계)",
+      "host": "행정안전부",
+      "prize": "아이스크림 1만원권 3명(우수 의견)·편의점 5천원권 100명",
+      "deadline": "2026-12-16",
+      "announce": "12월 중 홈페이지 공지",
+      "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 홍보사업 이용자 만족도 조사 (5페이지)",
+      "host": "아하!(서울시립청소년성문화센터)",
+      "prize": "다이소 상품권 1만원권 30명",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-17",
+      "url": "https://forms.gle/EiS1epCPqDjBZTo2A",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년도 사학연금 홍보성과측정 종합 설문조사 (일반국민 구분)",
+      "host": "사립학교교직원연금공단",
+      "prize": "투썸 아이스 아메리카노R (300명)",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-22",
+      "url": "https://forms.gle/q7399PDVAKc5PD7v6",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 경영 우수사례(Best Practice) 온라인 시민 투표 (9건 중 2건 선택)",
+      "host": "대전시설관리공단",
+      "prize": "모바일 기프티콘 (40명)",
+      "deadline": "2026-12-16",
+      "announce": "공지 없음",
+      "url": "https://form.naver.com/response/5KJcWLUo9M2",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "제7회 혁신·ESG 아이디어 공모전 시민 선호도 투표 (10건 5점 척도)",
+      "host": "시흥도시공사",
+      "prize": "시흥화폐 시루 5,000원권 (10명)",
+      "deadline": "2026-12-16",
+      "announce": "공지 없음",
+      "url": "https://form.naver.com/response/5EPzKOKYNv9",
+      "collected_at": "2026-12-13T14:07:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 BISCO 새로고침 적극행정 우수사례 시민투표 (4건 선택)",
+      "host": "부산시설공단",
+      "prize": "커피 기프티콘 (100명)",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-17",
+      "url": "https://form.naver.com/response/5dv1vN0sTd3",
+      "collected_at": "2026-12-15T14:06:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "기록 속 정답찾기 이벤트 및 국가기록포털 사용자 만족도 조사 (퀴즈 2문항 — 1심 징역 5년 / 자기컵, 만족도 14문항)",
+      "host": "국가기록원 국가기록포털",
+      "prize": "음료 쿠폰 1만원 (120명)",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-18",
+      "url": "https://form.naver.com/response/I9wrveCUrHM",
+      "collected_at": "2026-12-16T14:04:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 산업연구원 홈페이지 제2차 만족도 조사 (13문항)",
+      "host": "산업연구원(KIET)",
+      "prize": "음료권 모바일쿠폰 (50명)",
+      "deadline": "2026-12-16",
+      "announce": "2026-12-18",
+      "url": "https://forms.gle/ioqEZmpGQUBR3Z7f8",
+      "collected_at": "2026-12-16T14:04:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
