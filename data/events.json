@@ -477,6 +477,23 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026년 하반기 올림픽스포츠센터 홍보효과성 설문조사 (10페이지, 센터 이용 경험 없음·인지경로 '포털사이트 검색')",
+      "host": "한국체육산업개발 분당올림픽스포츠센터",
+      "prize": "배달의민족 1만원권 (40명)",
+      "deadline": "2026-12-21",
+      "announce": "미정",
+      "url": "https://form.naver.com/response/JP2bBVAwEOb",
+      "collected_at": "2026-12-17T14:05:16+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
