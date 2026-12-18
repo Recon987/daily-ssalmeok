@@ -3,23 +3,6 @@
   "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
   "events": [
     {
-      "name": "퀴즈풀고 맥북받자! 에너지정책소통센터 홍보캠페인",
-      "host": "한국에너지정보문화재단",
-      "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명 (총 313명)",
-      "deadline": "2026-12-17",
-      "announce": "2026-12-18",
-      "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "쉽게 배우는 사회연대경제 공익캠페인 — 능력고사 (5문항)",
       "host": "행정안전부 · 다음(DK비즈니스센터)",
       "prize": "BBQ치킨·도미노피자·BHC 각 20명, 투썸·이디야 아메리카노 각 100명, 메가커피 5천원권 100명 (총 360명)",
@@ -349,23 +332,6 @@
       "deadline": "2026-12-20",
       "announce": "2026-12-23",
       "url": "https://form.naver.com/response/JwRc40jOXhC",
-      "collected_at": "2026-12-13T14:07:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "국민연금 '온에어' 새 단장 기념 초성 퀴즈 (정답: 온에어)",
-      "host": "국민연금공단",
-      "prize": "다이소 모바일 금액권 5,000원 (60명)",
-      "deadline": "2026-12-17",
-      "announce": "경품 개별 발송",
-      "url": "https://form.naver.com/response/Gnh9pnSDruM",
       "collected_at": "2026-12-13T14:07:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
@@ -1131,6 +1097,40 @@
       "announce": "2026-12-18",
       "url": "https://forms.gle/ioqEZmpGQUBR3Z7f8",
       "collected_at": "2026-12-16T14:04:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "퀴즈풀고 맥북받자! 에너지정책소통센터 홍보캠페인",
+      "host": "한국에너지정보문화재단",
+      "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명 (총 313명)",
+      "deadline": "2026-12-17",
+      "announce": "2026-12-18",
+      "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "국민연금 '온에어' 새 단장 기념 초성 퀴즈 (정답: 온에어)",
+      "host": "국민연금공단",
+      "prize": "다이소 모바일 금액권 5,000원 (60명)",
+      "deadline": "2026-12-17",
+      "announce": "경품 개별 발송",
+      "url": "https://form.naver.com/response/Gnh9pnSDruM",
+      "collected_at": "2026-12-13T14:07:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
