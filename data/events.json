@@ -358,6 +358,142 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "생생부천과 함께하는 시민참여 '부천페이' 퀴즈 이벤트 (정답 ③ 2027년 1월 6일 / 쓴 만큼 혜택·실시간 캐시백 지급)",
+      "host": "부천시 홍보담당관(생생부천)",
+      "prize": "모바일 커피 쿠폰(아메리카노 1잔) 100명",
+      "deadline": "2026-12-20",
+      "announce": "2026-12-23 공지",
+      "url": "https://form.naver.com/response/7f6ZRebqA34",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 KCA 혁신과제 국민체감도 조사 (7쪽, 5점 척도 보통)",
+      "host": "한국소비자원",
+      "prize": "디지털 온누리상품권 2만원권 60명",
+      "deadline": "2026-12-23",
+      "announce": "개별 안내",
+      "url": "https://form.naver.com/response/78Jo0sCkMwQ",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 KCA 국정과제 국민체감도 설문조사 (2쪽)",
+      "host": "한국소비자원",
+      "prize": "디지털 온누리상품권 2만원권 50명",
+      "deadline": "2026-12-23",
+      "announce": "개별 안내",
+      "url": "https://form.naver.com/response/IT7o18tHJUg",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "SH 청렴일보 - 도전! 시민 팩트체커 (퀴즈 3문항: ISO 37001·37301 / 모바일 청렴 클린콜 / 퇴직자 윤리지침)",
+      "host": "서울주택도시개발공사(SH)",
+      "prize": "커피 기프티콘(메가커피 카페라떼) 100명",
+      "deadline": "2026-12-24",
+      "announce": "개별 연락",
+      "url": "https://form.naver.com/response/IMG7wP92VsG",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+      "host": "경기도농수산진흥원",
+      "prize": "메가MGC커피 아메리카노 50명",
+      "deadline": "2026-12-21",
+      "announce": "2026-12-23",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 CS 우수사례 및 BEST 친절역 시민 온라인 투표",
+      "host": "광주교통공사",
+      "prize": "모바일 상품권 3,000원 90명",
+      "deadline": "2026-12-22",
+      "announce": "기관 공지",
+      "url": "https://www.grtc.co.kr/subway/poll/poll142",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 하반기 홈페이지 이용 고객 만족도 조사 (19문항)",
+      "host": "광주교통공사",
+      "prize": "커피 기프티콘 40명",
+      "deadline": "2026-12-20",
+      "announce": "기관 공지",
+      "url": "https://www.grtc.co.kr/subway/poll/poll136",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 경륜·경정 브랜드 공감도 조사 이벤트 (20문항)",
+      "host": "국민체육진흥공단 경륜경정총괄본부",
+      "prize": "네이버페이 포인트 5,000원권 200명",
+      "deadline": "2026-12-24",
+      "announce": "2026-12-30 공식 SNS",
+      "url": "https://form.naver.com/response/JrXZLp8092S",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
