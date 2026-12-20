@@ -511,6 +511,210 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "1Q 200커버드콜액티브 ETF 신규 상장 퀴즈 이벤트 (정답: 주도산업 / 주주환원 — 연합뉴스·하나자산운용 자료로 근거 확인)",
+      "host": "하나자산운용",
+      "prize": "이디야커피 딸기주스 (100명)",
+      "deadline": "2026-12-20",
+      "announce": "2027-01-08",
+      "url": "https://form.naver.com/response/BHYVR6InSQX",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "대구시 금주의 퀴즈 제383회 (정답: 핫 — '2027 대구핫페스티벌' 보도자료)",
+      "host": "대구광역시",
+      "prize": "모바일 상품권 5,000원 (10명)",
+      "deadline": "2026-12-20",
+      "announce": "미공개",
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 하반기 서울청년센터 광진 수요조사 (구글폼, 인지도 '전혀 모른다'·방문 '아니오'·미방문 사유 기타 '원주 거주')",
+      "host": "서울청년센터 광진",
+      "prize": "GS25 모바일 상품권 3,000원 (300명)",
+      "deadline": "2026-12-20",
+      "announce": "미공개",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트 (찬성 — 광한루 국보 승격·접근성 / 거주지 원주시)",
+      "host": "전북특별자치도 남원시",
+      "prize": "다이소 모바일 금액권 5,000원(55명)·메가커피 HOT 아메리카노(100명)",
+      "deadline": "2026-12-21",
+      "announce": "2026-12-24",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "[2026] 한국산업인력공단 대국민 소통 만족도 조사 (네이버폼, 척도 '보통'·정보 습득 경로 '기타: 이용해 본 적 없음')",
+      "host": "한국산업인력공단",
+      "prize": "스타벅스 아메리카노 기프티콘 (인원 미표기)",
+      "deadline": "2026-12-21",
+      "announce": "미공개",
+      "url": "https://form.naver.com/response/93VwNrsR5CR",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사 (구글폼, 구독안함·만족도 보통·사업 모른다)",
+      "host": "한국건강가정진흥원",
+      "prize": "컴포즈커피 5,000원권 (60명)",
+      "deadline": "2026-12-21",
+      "announce": "미공개",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 용인문화재단 5대사업을 뽑아주세요! (구글폼 — '가을 별빛광장' 선택)",
+      "host": "용인문화재단",
+      "prize": "이디야 밀크티 (50명)",
+      "deadline": "2026-12-22",
+      "announce": "2026-12-28",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "'26년 기획예산처 정책 MVP 심사 (mpb.opentest.kr — 정책 3개 선택: 청년예산 언박싱·일자리 양극화 극복·혼인·출산·양육 3종 패키지)",
+      "host": "기획예산처",
+      "prize": "기프티콘 2만원 (100명)",
+      "deadline": "2026-12-24",
+      "announce": "미공개",
+      "url": "https://mpb.opentest.kr/",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "<KTX매거진> 독자 설문 조사 (네이버폼 1쪽 — 여행·40~50대·강원도·자연·보통)",
+      "host": "코레일 KTX매거진",
+      "prize": "낙산비치 숙박권(2)·캐시미어 카디건(2)·티슈 세트(10)",
+      "deadline": "2026-12-25",
+      "announce": "2027-01-27",
+      "url": "https://form.naver.com/response/6eFCHQ72qRf",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "월간 [통상] 12월 퀴즈 EVENT (가로 탄소국경조정제도 / 세로 탄소누출, 4지선다 ➍ — 통상 12월호 기사로 근거 확인)",
+      "host": "산업통상부",
+      "prize": "커피 기프티콘 (10명)",
+      "deadline": "2026-12-31",
+      "announce": "미공개",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "\"국가해양환경 온라인 교육센터(플랫폼)\" 이용만족도 및 교육과정 설문조사 (네이버폼 25문항 — 이용 경험 없음·척도 보통)",
+      "host": "국가해양환경교육센터",
+      "prize": "투썸 케이크(10)·투썸 아메리카노(90) (100명)",
+      "deadline": "2026-12-29",
+      "announce": "2026-12-30",
+      "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "[원-윈도우] 홈페이지 만족도 설문조사 (구글폼 7쪽 — 처음 방문·모바일·만족도 보통)",
+      "host": "한국지능정보사회진흥원(NIA)",
+      "prize": "모바일 상품권(편의점) (100명)",
+      "deadline": "2026-12-27",
+      "announce": "미공개",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
