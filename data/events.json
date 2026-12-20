@@ -343,23 +343,6 @@
       }
     },
     {
-      "name": "광주환경공단 웹진 '함께 green 광주' 고객 만족도 조사 (미구독·만족도 '보통')",
-      "host": "광주환경공단",
-      "prize": "모바일 커피쿠폰 (40명)",
-      "deadline": "2026-12-19",
-      "announce": "미정",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
-      "collected_at": "2026-12-18T14:08:42+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "생생부천과 함께하는 시민참여 '부천페이' 퀴즈 이벤트 (정답 ③ 2027년 1월 6일 / 쓴 만큼 혜택·실시간 캐시백 지급)",
       "host": "부천시 홍보담당관(생생부천)",
       "prize": "모바일 커피 쿠폰(아메리카노 1잔) 100명",
@@ -486,6 +469,40 @@
       "announce": "2026-12-30 공식 SNS",
       "url": "https://form.naver.com/response/JrXZLp8092S",
       "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사 (구글폼 10문항, 이벤트로 처음 알게 됨·방문빈도 '월 1회 이상'·만족도 '보통')",
+      "host": "성평등가족부",
+      "prize": "커피·제과 1만원 (300명)",
+      "deadline": "2026-12-20",
+      "announce": "2026-12-24",
+      "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+      "collected_at": "2026-12-20T09:03:21+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "🎁 2026 지진안전 누리집 12월 퀴즈 EVENT! (구글폼, 정답 O / X / O — 엘리베이터·운전 중·전철)",
+      "host": "행정안전부 지진안전 누리집",
+      "prize": "모바일 상품권 5,000원 (30명)",
+      "deadline": "2026-12-22",
+      "announce": "2026-12-24 누리집 공지",
+      "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
+      "collected_at": "2026-12-20T09:03:21+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -1351,6 +1368,23 @@
       "deadline": "2026-12-18",
       "announce": "2026-12-22 홈페이지 공지",
       "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32",
+      "collected_at": "2026-12-18T14:08:42+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "광주환경공단 웹진 '함께 green 광주' 고객 만족도 조사 (미구독·만족도 '보통')",
+      "host": "광주환경공단",
+      "prize": "모바일 커피쿠폰 (40명)",
+      "deadline": "2026-12-19",
+      "announce": "미정",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
       "collected_at": "2026-12-18T14:08:42+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
