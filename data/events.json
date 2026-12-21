@@ -511,6 +511,91 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 (정답: 앤트로픽)",
+      "host": "한국투자신탁운용 ACE ETF",
+      "prize": "투썸플레이스 애플망고주스R+아메리카노R (50명)·망고생 케이크 (50명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-07 (ACE ETF 홈페이지)",
+      "url": "https://www.aceetf.co.kr/cs/notice/7544",
+      "collected_at": "2026-12-21T14:04:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년도 군포시청소년재단 온라인 소통채널(SNS) 2차 만족도 조사 (구글폼, 이용 채널·행동 경험 없음·만족도 보통)",
+      "host": "군포시청소년재단",
+      "prize": "모바일 온누리상품권 1만원권 (30명)",
+      "deadline": "2026-12-27",
+      "announce": "미공지 (재단 홈페이지·SNS 공지)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
+      "collected_at": "2026-12-21T14:04:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "청소년 글로벌 역량강화 사업 인지도 및 수요조사 (네이버폼 8단계, 일반 국민·전혀 알지 못했다 응답)",
+      "host": "한국청소년활동진흥원",
+      "prize": "편의점 모바일 기프티콘 5,000원권 (100명)",
+      "deadline": "2026-12-23",
+      "announce": "미공지 (개별 안내)",
+      "url": "https://form.naver.com/response/FolmPOA1eyh",
+      "collected_at": "2026-12-21T14:04:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 12월 제주 관광 데이터 한 판! (퀴즈 정답: 자연경관 감상·가족/친지·일반 렌터카·3.75일·산/오름/올레길 트레킹)",
+      "host": "제주관광공사 제주관광빅데이터플랫폼",
+      "prize": "네이버페이 포인트 1만원권 (50명)",
+      "deadline": "2026-12-27",
+      "announce": "2026-12-28 제주관광빅데이터플랫폼 홈페이지",
+      "url": "https://form.naver.com/response/6HNYBNx9kx1",
+      "collected_at": "2026-12-21T14:04:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "새로워진 B월드 리뉴얼 이벤트 (AI 검색 'B월드 리뉴얼이 궁금해요' 체험 후 응모)",
+      "host": "SK브로드밴드",
+      "prize": "맥북 에어M5 512GB(1명)·다이슨 에어랩 멀티 스타일러 앤 드라이어(2명)·네이버페이 5만원(30명)·배달의민족 3만원(73명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01 초 B world 홈페이지 공지 및 개별 연락",
+      "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
+      "collected_at": "2026-12-21T14:04:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
