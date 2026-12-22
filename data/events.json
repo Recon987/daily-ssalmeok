@@ -3,23 +3,6 @@
   "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
   "events": [
     {
-      "name": "방송통계포털 12월 OX 퀴즈",
-      "host": "통계청 방송통계포털",
-      "prize": "커피 기프티콘 200명 (그 외 상품권·치킨)",
-      "deadline": "2026-12-21",
-      "announce": "2026-12-23",
-      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 행복원주 12월 제564호 독자퀴즈",
       "host": "원주시 시정홍보실",
       "prize": "온누리상품권 (소정, 인원 미정)",
@@ -77,23 +60,6 @@
       "deadline": "2026-12-25",
       "announce": "개별 연락",
       "url": "https://form.naver.com/response/85CTF0wqK8r",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "웹진 〈장애인과 일터〉 2026년 12월 초성퀴즈 (정답: 실질적 평등)",
-      "host": "한국장애인고용공단",
-      "prize": "음료 기프티콘 (10명)",
-      "deadline": "2026-12-21",
-      "announce": "개별 연락",
-      "url": "https://form.naver.com/response/5ICuoJLc9MS",
       "collected_at": "2026-12-12T22:44:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
@@ -207,23 +173,6 @@
       }
     },
     {
-      "name": "2026년 하반기 올림픽스포츠센터 홍보효과성 설문조사 (10페이지, 센터 이용 경험 없음·인지경로 '포털사이트 검색')",
-      "host": "한국체육산업개발 분당올림픽스포츠센터",
-      "prize": "배달의민족 1만원권 (40명)",
-      "deadline": "2026-12-21",
-      "announce": "미정",
-      "url": "https://form.naver.com/response/JP2bBVAwEOb",
-      "collected_at": "2026-12-17T14:05:16+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "한국수산자원공단(FIRA) 콘텐츠 만족도 조사 (46문항, SNS 채널 구독 경험 '접해본 적 없음'·만족도 '보통')",
       "host": "한국수산자원공단",
       "prize": "커피 쿠폰 (30명)",
@@ -292,23 +241,6 @@
       }
     },
     {
-      "name": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
-      "host": "경기도농수산진흥원",
-      "prize": "메가MGC커피 아메리카노 50명",
-      "deadline": "2026-12-21",
-      "announce": "2026-12-23",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
-      "collected_at": "2026-12-19T14:03:31+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 CS 우수사례 및 BEST 친절역 시민 온라인 투표",
       "host": "광주교통공사",
       "prize": "모바일 상품권 3,000원 90명",
@@ -350,57 +282,6 @@
       "announce": "2026-12-24 누리집 공지",
       "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
       "collected_at": "2026-12-20T09:03:21+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트 (찬성 — 광한루 국보 승격·접근성 / 거주지 원주시)",
-      "host": "전북특별자치도 남원시",
-      "prize": "다이소 모바일 금액권 5,000원(55명)·메가커피 HOT 아메리카노(100명)",
-      "deadline": "2026-12-21",
-      "announce": "2026-12-24",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
-      "collected_at": "2026-12-20T14:03:05+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "[2026] 한국산업인력공단 대국민 소통 만족도 조사 (네이버폼, 척도 '보통'·정보 습득 경로 '기타: 이용해 본 적 없음')",
-      "host": "한국산업인력공단",
-      "prize": "스타벅스 아메리카노 기프티콘 (인원 미표기)",
-      "deadline": "2026-12-21",
-      "announce": "미공개",
-      "url": "https://form.naver.com/response/93VwNrsR5CR",
-      "collected_at": "2026-12-20T14:03:05+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사 (구글폼, 구독안함·만족도 보통·사업 모른다)",
-      "host": "한국건강가정진흥원",
-      "prize": "컴포즈커피 5,000원권 (60명)",
-      "deadline": "2026-12-21",
-      "announce": "미공개",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
-      "collected_at": "2026-12-20T14:03:05+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -599,125 +480,6 @@
     }
   ],
   "expired": [
-    {
-      "name": "풍수해·지진재해보험 OX 퀴즈 (5문항, 정답 X·O·O·X·O)",
-      "host": "행정안전부",
-      "prize": "편의점 상품권 5,000원권 (1,000명)",
-      "deadline": "2026-12-12",
-      "announce": "2026-12-18",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 정부 디지털 소통 활동 온라인 평가",
-      "host": "문화체육관광부",
-      "prize": "디지털 온누리상품권 3만원(50명) · 커피(450명)",
-      "deadline": "2026-12-13",
-      "announce": "2026-12-17",
-      "url": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 소통채널 만족도 조사 (58문항·10페이지)",
-      "host": "국무총리실(국무조정실·국무총리비서실)",
-      "prize": "네이버페이 포인트 1만원권 550명",
-      "deadline": "2026-12-13",
-      "announce": "2026-12-15",
-      "url": "https://form.naver.com/response/AOMyFsxvyFC",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "[사이언스올] 이용 만족도 조사 EVENT (성인용, 12:1x 제출)",
-      "host": "사이언스올",
-      "prize": "네이버페이 상품권 2만원 10명·5천원 200명 (총 210명)",
-      "deadline": "2026-12-13",
-      "announce": "2026-12-16",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 시민이 뽑은 안양시 10대 뉴스 투표 (18개 중 10개 선택)",
-      "host": "안양시",
-      "prize": "메가커피 기프티콘 (50명)",
-      "deadline": "2026-12-13",
-      "announce": "2026-12 중 발송",
-      "url": "https://form.naver.com/response/E81AltezcIg",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사 (닉네임 `recon9873430`)",
-      "host": "국립환경과학원",
-      "prize": "모바일 기프티콘 (50명)",
-      "deadline": "2026-12-13",
-      "announce": "2026-12-23",
-      "url": "https://form.naver.com/response/AzVRgpv7cus",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "〈모두의 카드〉 정책 홍보 캠페인 설문조사",
-      "host": "문화체육관광부(대한민국 정부)",
-      "prize": "백화점 3만원권 5명·치킨 10명·커피 85명 (100명)",
-      "deadline": "2026-12-13",
-      "announce": "2026-12-18",
-      "url": "https://form.naver.com/response/8dZF4fC3RY0",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
     {
       "name": "북항 재개발사업 국민체감도 설문조사 (22문항)",
       "host": "부산항만공사",
@@ -1609,6 +1371,125 @@
       "deadline": "2026-12-20",
       "announce": "미공개",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "방송통계포털 12월 OX 퀴즈",
+      "host": "통계청 방송통계포털",
+      "prize": "커피 기프티콘 200명 (그 외 상품권·치킨)",
+      "deadline": "2026-12-21",
+      "announce": "2026-12-23",
+      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "웹진 〈장애인과 일터〉 2026년 12월 초성퀴즈 (정답: 실질적 평등)",
+      "host": "한국장애인고용공단",
+      "prize": "음료 기프티콘 (10명)",
+      "deadline": "2026-12-21",
+      "announce": "개별 연락",
+      "url": "https://form.naver.com/response/5ICuoJLc9MS",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 하반기 올림픽스포츠센터 홍보효과성 설문조사 (10페이지, 센터 이용 경험 없음·인지경로 '포털사이트 검색')",
+      "host": "한국체육산업개발 분당올림픽스포츠센터",
+      "prize": "배달의민족 1만원권 (40명)",
+      "deadline": "2026-12-21",
+      "announce": "미정",
+      "url": "https://form.naver.com/response/JP2bBVAwEOb",
+      "collected_at": "2026-12-17T14:05:16+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+      "host": "경기도농수산진흥원",
+      "prize": "메가MGC커피 아메리카노 50명",
+      "deadline": "2026-12-21",
+      "announce": "2026-12-23",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트 (찬성 — 광한루 국보 승격·접근성 / 거주지 원주시)",
+      "host": "전북특별자치도 남원시",
+      "prize": "다이소 모바일 금액권 5,000원(55명)·메가커피 HOT 아메리카노(100명)",
+      "deadline": "2026-12-21",
+      "announce": "2026-12-24",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "[2026] 한국산업인력공단 대국민 소통 만족도 조사 (네이버폼, 척도 '보통'·정보 습득 경로 '기타: 이용해 본 적 없음')",
+      "host": "한국산업인력공단",
+      "prize": "스타벅스 아메리카노 기프티콘 (인원 미표기)",
+      "deadline": "2026-12-21",
+      "announce": "미공개",
+      "url": "https://form.naver.com/response/93VwNrsR5CR",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사 (구글폼, 구독안함·만족도 보통·사업 모른다)",
+      "host": "한국건강가정진흥원",
+      "prize": "컴포즈커피 5,000원권 (60명)",
+      "deadline": "2026-12-21",
+      "announce": "미공개",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
       "collected_at": "2026-12-20T14:03:05+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
