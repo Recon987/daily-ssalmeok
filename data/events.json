@@ -241,23 +241,6 @@
       }
     },
     {
-      "name": "2026년 CS 우수사례 및 BEST 친절역 시민 온라인 투표",
-      "host": "광주교통공사",
-      "prize": "모바일 상품권 3,000원 90명",
-      "deadline": "2026-12-22",
-      "announce": "기관 공지",
-      "url": "https://www.grtc.co.kr/subway/poll/poll142",
-      "collected_at": "2026-12-19T14:03:31+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026 경륜·경정 브랜드 공감도 조사 이벤트 (20문항)",
       "host": "국민체육진흥공단 경륜경정총괄본부",
       "prize": "네이버페이 포인트 5,000원권 200명",
@@ -265,40 +248,6 @@
       "announce": "2026-12-30 공식 SNS",
       "url": "https://form.naver.com/response/JrXZLp8092S",
       "collected_at": "2026-12-19T14:03:31+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "🎁 2026 지진안전 누리집 12월 퀴즈 EVENT! (구글폼, 정답 O / X / O — 엘리베이터·운전 중·전철)",
-      "host": "행정안전부 지진안전 누리집",
-      "prize": "모바일 상품권 5,000원 (30명)",
-      "deadline": "2026-12-22",
-      "announce": "2026-12-24 누리집 공지",
-      "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
-      "collected_at": "2026-12-20T09:03:21+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 용인문화재단 5대사업을 뽑아주세요! (구글폼 — '가을 별빛광장' 선택)",
-      "host": "용인문화재단",
-      "prize": "이디야 밀크티 (50명)",
-      "deadline": "2026-12-22",
-      "announce": "2026-12-28",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
-      "collected_at": "2026-12-20T14:03:05+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -582,57 +531,6 @@
     }
   ],
   "expired": [
-    {
-      "name": "북항 재개발사업 국민체감도 설문조사 (22문항)",
-      "host": "부산항만공사",
-      "prize": "커피 쿠폰 (50명)",
-      "deadline": "2026-12-13",
-      "announce": "공고 없음",
-      "url": "https://form.naver.com/response/4Jz7MccI3Pr",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 충남문화포털 이용자 만족도 조사 및 경품 이벤트",
-      "host": "충남문화관광재단",
-      "prize": "투썸플레이스 아메리카노R (460명)",
-      "deadline": "2026-12-13",
-      "announce": "2026-12-15",
-      "url": "https://forms.gle/1GY2c93x1FhA7T7d6",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "인천항만공사 홈페이지 이용자 만족도 조사 (20문항, 4개 사이트 중 대표홈페이지)",
-      "host": "인천항만공사",
-      "prize": "아메리카노 기프티콘 (200명)",
-      "deadline": "2026-12-13",
-      "announce": "2026-12-17",
-      "url": "https://srv.sthp.kr/survey/20260453/",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
     {
       "name": "2026년 농지은행 인지도 및 홍보 만족도 조사 (24문항, 인지도 '전혀 모름' 응답)",
       "host": "한국농어촌공사 농지은행",
@@ -1592,6 +1490,57 @@
       "deadline": "2026-12-21",
       "announce": "미공개",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 CS 우수사례 및 BEST 친절역 시민 온라인 투표",
+      "host": "광주교통공사",
+      "prize": "모바일 상품권 3,000원 90명",
+      "deadline": "2026-12-22",
+      "announce": "기관 공지",
+      "url": "https://www.grtc.co.kr/subway/poll/poll142",
+      "collected_at": "2026-12-19T14:03:31+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "🎁 2026 지진안전 누리집 12월 퀴즈 EVENT! (구글폼, 정답 O / X / O — 엘리베이터·운전 중·전철)",
+      "host": "행정안전부 지진안전 누리집",
+      "prize": "모바일 상품권 5,000원 (30명)",
+      "deadline": "2026-12-22",
+      "announce": "2026-12-24 누리집 공지",
+      "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
+      "collected_at": "2026-12-20T09:03:21+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 용인문화재단 5대사업을 뽑아주세요! (구글폼 — '가을 별빛광장' 선택)",
+      "host": "용인문화재단",
+      "prize": "이디야 밀크티 (50명)",
+      "deadline": "2026-12-22",
+      "announce": "2026-12-28",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
       "collected_at": "2026-12-20T14:03:05+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
