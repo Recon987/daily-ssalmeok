@@ -528,6 +528,40 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026년 순천소식지 만족도 설문조사 (네이버폼 12문항, 구독·만족 이유 기타 '접해본 적 없음', 만족도 보통)",
+      "host": "전남광주통합특별시 순천시",
+      "prize": "1만원 상당 모바일 기프티콘 (50명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-08까지 개별 연락",
+      "url": "https://form.naver.com/response/KR6kMKBvSHQ",
+      "collected_at": "2026-12-23T14:09:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "「오늘밤 서울은?」 서울윈터페스티벌 스탬프 투어 (스탬프 9개 완주 → 이벤트 참여 완료)",
+      "host": "서울특별시·다음(DK비즈니스센터)",
+      "prize": "BBQ 황금올리브치킨+콜라 1.25L (10명)·투썸 플레이스 아메리카노 R (150명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-08 11:00 공익캠페인 페이지",
+      "url": "https://campaign.daum-kg.net/seoul24open",
+      "collected_at": "2026-12-23T14:09:41+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
