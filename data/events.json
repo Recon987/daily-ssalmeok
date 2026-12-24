@@ -460,6 +460,159 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "KIGAM e-소식지 <지질자원사람> 및 공식 SNS 채널 만족도조사 (네이버폼 9쪽 25문항, 채널 '없음'·전혀 모른다·만족도 보통·SNS 4종 모두 '이용 안 함')",
+      "host": "한국지질자원연구원(KIGAM)",
+      "prize": "네이버페이 모바일 기프티콘 1만원권 (30명)",
+      "deadline": "2027-01-07",
+      "announce": "미정",
+      "url": "https://form.naver.com/response/FJ79E5yC8NY",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "전력을 다해 맞혀라! 전력퀴즈 2차 (정답 ② 11년·① 약 9분·③ 혁신상 5관왕)",
+      "host": "한국전력공사",
+      "prize": "투썸플레이스 아메리카노 (100명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-07 개별 문자",
+      "url": "https://kepcoquiz.kr/",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년도 국민권익위원회 국민참여 정책평가(1분과) (네이버폼 8쪽, 7개 과제 4문항씩 모두 '보통')",
+      "host": "국민권익위원회",
+      "prize": "추첨 경품 (종류·금액 미표기)",
+      "deadline": "2026-12-24",
+      "announce": "미표기",
+      "url": "https://form.naver.com/response/CHcMVGldTnh",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년도 국민권익위원회 국민참여 정책평가(2분과) (네이버폼 8쪽, 7개 과제 4문항씩 모두 '보통')",
+      "host": "국민권익위원회",
+      "prize": "추첨 경품 (종류·금액 미표기)",
+      "deadline": "2026-12-24",
+      "announce": "미표기",
+      "url": "https://form.naver.com/response/FoCbnOrNJnG",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 부산경제진흥원 BEST 지원사업 투표 이벤트 (네이버폼 4쪽, '03 소상공인 민생 회복' 선택·이유 2개·응원 메시지)",
+      "host": "부산경제진흥원",
+      "prize": "투썸플레이스 뉴욕치즈 피스+아메리카노 R 2잔 (20명)",
+      "deadline": "2026-12-27",
+      "announce": "2026-12-29 이메일 개별 발송",
+      "url": "https://form.naver.com/response/ACscBoq8Alf",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "농식품 공공데이터 신규개방 수요 및 만족도 조사 (구글폼, 40대·공공기관, 활용 경험 '없다'→'포털을 몰라서'로 조기 종료 경로)",
+      "host": "농림축산식품부·농림수산식품교육문화정보원",
+      "prize": "모바일 커피쿠폰 5,000원 (100명)",
+      "deadline": "2026-12-24",
+      "announce": "미표기",
+      "url": "https://forms.gle/XTnEtYx66NSn94hB6",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "부산 동래구 평생학습 수요조사 (구글폼 6부, 40~49세·동래구 외 거주·직장인, 참여 경험 '없다')",
+      "host": "부산광역시 동래구",
+      "prize": "커피쿠폰 (300명)",
+      "deadline": "2026-12-24",
+      "announce": "미표기",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "상미당 뉴스룸 가로세로 낱말 퍼즐 이벤트 (정답 가로① 알파쉽 ② 푸드뱅크 / 세로③ 베리밤파티 ④ 레드루돌프)",
+      "host": "상미당 뉴스룸(SPC그룹)",
+      "prize": "해피콘 1만원 (10명)·해피콘 2만원 (5명)·해피 폭탄 패키지 (3명)",
+      "deadline": "2026-12-31",
+      "announce": "미정",
+      "url": "https://www.smdnewsroom.co.kr/spc-event-2026-1210/",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "월간 <서울의회> 웹진 vol.290 가로세로 낱말퀴즈 (정답 가로① 시민 ② 상생협력 ③ 책임의정 / 세로① 알파쉽 ② 기초의원 ③ 도시경쟁력)",
+      "host": "서울특별시의회",
+      "prize": "투썸플레이스 떠먹는 아박+아메리카노 (10명)",
+      "deadline": "2026-12-30",
+      "announce": "2027년 1월호 웹진",
+      "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+      "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
