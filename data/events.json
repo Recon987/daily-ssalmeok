@@ -494,6 +494,74 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026 코레일 베스트 서비스 국민투표 (10개 후보 중 3개: 코레일+ 통합앱 출시·노후 무궁화호 객차 리모델링·수도권 전철 15분 이내 재승차 기본 운임 면제)",
+      "host": "한국철도공사(코레일)",
+      "prize": "아메리카노 기프티콘 (500명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-08",
+      "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+      "collected_at": "2026-12-25T14:05:39+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "연안포털 연안상식 퀴즈 이벤트 (정답: 4번 해수욕장 시설 이용료)",
+      "host": "해양수산부(해양공간정책과)",
+      "prize": "모바일 기프티콘 5,000원 상당 (100명)",
+      "deadline": "2026-12-28",
+      "announce": "미안내",
+      "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
+      "collected_at": "2026-12-25T14:05:39+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 <TS 매거진> 겨울호 '오늘도 무사고' 안전수칙 퀴즈 이벤트 (정답: 과속·횡단·몸비·휴식·벨트·점검)",
+      "host": "한국교통안전공단",
+      "prize": "TS 여행용 파우치 (50명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-05 개별 이메일",
+      "url": "https://forms.gle/yDAiMHbCshFxU3416",
+      "collected_at": "2026-12-25T14:05:39+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년도 국립박물관문화재단 누리집 만족도 조사 (네이버폼 2쪽 16문항, 첫 방문·만족도 보통·개선점 의견 기재)",
+      "host": "국립박물관문화재단",
+      "prize": "커피 기프티콘 (추첨)",
+      "deadline": "2026-12-27",
+      "announce": "개별 연락",
+      "url": "https://form.naver.com/response/A2bCh8gFUVm",
+      "collected_at": "2026-12-25T14:05:39+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
