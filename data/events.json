@@ -494,6 +494,142 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "제11회 뉴스민 어워즈 2026 '올해의 좋은 기사' 투표 (구글폼 8쪽 — 기사 분기별 2편씩 8편·칼럼 2편·영상 2편 선택)",
+      "host": "뉴스민",
+      "prize": "커피 쿠폰 (30명)·그중 10명 도서 「2026 KINN 리포트」",
+      "deadline": "2026-12-27",
+      "announce": "2026-12-28",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 알기 쉬운 입법예고 만족도 조사 (구글폼 — 만족도·도움 '보통'·우선 소개 기준 2개 선택·자유의견)",
+      "host": "법제처",
+      "prize": "커피 기프티콘 (10명)",
+      "deadline": "2026-12-29",
+      "announce": "개별 안내",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSccPDL1PzMDJzkNRHQfZ01r7cyCkC8oDC97LMxNY1AkNpKQVA/viewform",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "국악사전 인물편 공개 기념 초성 이벤트 (이름 이창섭 → 초성 ㅇㅊㅅ 표제어 '이창석' https://www.gugak.go.kr/ency/topic/view/2835)",
+      "host": "국립국악원",
+      "prize": "커피 기프티콘 (50명)",
+      "deadline": "2026-12-27",
+      "announce": "2026-12-28",
+      "url": "https://www.gugak.go.kr/site/program/board/basicboard/view?menuid=001005006001&pagesize=10&boardtypeid=58&boardid=49340&lang=ko",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 마약청정 대한민국 정보시스템 만족도 조사 (40대 남성·월 1회 미만·유입경로 직접입력·Q1~Q8/Q10/Q12/Q13 보통·Q9 '이용한 적 없다')",
+      "host": "식품의약품안전처·한국의약품안전관리원",
+      "prize": "3,000원 상당 기프티콘 (40명)",
+      "deadline": "2026-12-27",
+      "announce": "미공지",
+      "url": "https://form.drugsafe.or.kr/v/lPACrd9aG38LAVw86CJQ",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "통일플러스센터 홈페이지 2026년도 만족도 설문조사 (네이버폼 4쪽 20문항 — 모두 보통·불편사항 없음·처음 알게 됨)",
+      "host": "통일부 통일플러스센터",
+      "prize": "스타벅스 아메리카노(Tall) 모바일 상품권 (50명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-04",
+      "url": "https://form.naver.com/response/59eD6Nhi0bG",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 에어코리아 고객만족도 조사 (5단계 15문항 — 보통·처음 알았다·연 몇 회·일반군·AI 활용 '내 의사에 맞게 설문되었다', Q11 # 표기)",
+      "host": "한국환경공단(에어코리아)",
+      "prize": "GS25 모바일 상품권 5,000원 (200명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01-08",
+      "url": "https://www.airkorea.or.kr/web/eventPopup",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 정부24 개선의견 이벤트 '이렇게 바뀌면 좋겠어요' (4문항 주관식 의견, 로그인 없이 제출)",
+      "host": "행정안전부 정부24",
+      "prize": "네이버페이 1만원권 (400명)",
+      "deadline": "2026-12-30",
+      "announce": "2027-01-19 주 개별 안내",
+      "url": "https://www.gov.kr/",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "국립한글박물관 《한박웃음》 12월호 ① 소식지 읽고 정답 맞히기 (글자판 퀴즈 정답 세벌식·공안과·컴퓨터)",
+      "host": "국립한글박물관",
+      "prize": "네이버페이 포인트 5,000원 (20명)",
+      "deadline": "2026-12-31",
+      "announce": "개별 연락",
+      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_1.html",
+      "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
