@@ -3,63 +3,12 @@
   "note": "진행 중인 경품·퀴즈 이벤트 목록. 마감일(deadline, KST 기준 날짜)이 지난 항목은 scripts/update_data.py 가 expired 로 옮기고 페이지에서는 자동으로 숨겨집니다. 새 이벤트는 events 배열에 추가하세요.",
   "events": [
     {
-      "name": "2026년 행복원주 12월 제564호 독자퀴즈",
-      "host": "원주시 시정홍보실",
-      "prize": "온누리상품권 (소정, 인원 미정)",
-      "deadline": "2026-12-25",
-      "announce": "2027-01-01경",
-      "url": "https://www.wonju.go.kr/media/selectQuiz.do?key=771&quizNo=130&pageIndex=1",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "「서울, 모두를 위한 기본교육」 EVENT01 서울교육비전 집중탐사",
       "host": "서울특별시교육청 · 다음(DK비즈니스센터)",
       "prize": "BHC 후라이드콤보+콜라 15명 · 메가MGC커피 딸콩 세트 150명",
       "deadline": "2026-12-31",
       "announce": "2027-01-08 11:00",
       "url": "https://campaign.daum-kg.net/edu4all/",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "〈내 곁에 국민연금〉 2026년 하반기호 OX 퀴즈 (정답: O·O·O — 생애 첫 연금보험료 1개월 지원 / 군복무 크레딧 복무기간 전체 / 치매안심 재산관리서비스)",
-      "host": "국민연금공단",
-      "prize": "편의점 기프티콘 (15명)",
-      "deadline": "2026-12-25",
-      "announce": "개별 연락",
-      "url": "https://form.naver.com/response/GPydxAZDVPH",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "〈내 곁에 국민연금〉 2026년 하반기호 초성 퀴즈 (정답: 치매안심재산관리서비스)",
-      "host": "국민연금공단",
-      "prize": "커피 기프티콘 (15명)",
-      "deadline": "2026-12-25",
-      "announce": "개별 연락",
-      "url": "https://form.naver.com/response/85CTF0wqK8r",
       "collected_at": "2026-12-12T22:44:34+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
@@ -163,23 +112,6 @@
       "announce": "공지 없음(개별)",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
       "collected_at": "2026-12-18T14:08:42+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "<KTX매거진> 독자 설문 조사 (네이버폼 1쪽 — 여행·40~50대·강원도·자연·보통)",
-      "host": "코레일 KTX매거진",
-      "prize": "낙산비치 숙박권(2)·캐시미어 카디건(2)·티슈 세트(10)",
-      "deadline": "2026-12-25",
-      "announce": "2027-01-27",
-      "url": "https://form.naver.com/response/6eFCHQ72qRf",
-      "collected_at": "2026-12-20T14:03:05+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -565,74 +497,6 @@
     }
   ],
   "expired": [
-    {
-      "name": "[TIME 액티브 ETF] 연금 투자 고민·연금 AGENT 이벤트 (질문 응모)",
-      "host": "타임폴리오자산운용",
-      "prize": "투썸 따뜻한 아메리카노R (200명)",
-      "deadline": "2026-12-15",
-      "announce": "2026-12-28",
-      "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "문화누리 12월호 시민참여마당 (구글폼 4문항 — 정답 4개 모두 확인)",
-      "host": "창원문화재단",
-      "prize": "커피 기프티콘 (5명)",
-      "deadline": "2026-12-15",
-      "announce": "미정",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
-      "collected_at": "2026-12-15T14:06:41+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트 (스모어 6문항 — 결과 유형 확인)",
-      "host": "행정안전부",
-      "prize": "네이버페이 포인트 1만원 (30명)",
-      "deadline": "2026-12-15",
-      "announce": "2026-12-16",
-      "url": "https://smore.im/quiz/8Uy2HmTFsA",
-      "collected_at": "2026-12-15T14:06:41+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 (구글폼 5단계)",
-      "host": "행정안전부",
-      "prize": "아이스크림 1만원권 3명(우수 의견)·편의점 5천원권 100명",
-      "deadline": "2026-12-16",
-      "announce": "12월 중 홈페이지 공지",
-      "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
     {
       "name": "2026년 홍보사업 이용자 만족도 조사 (5페이지)",
       "host": "아하!(서울시립청소년성문화센터)",
@@ -1576,6 +1440,74 @@
       "announce": "미표기",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
       "collected_at": "2026-12-24T14:07:32+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 행복원주 12월 제564호 독자퀴즈",
+      "host": "원주시 시정홍보실",
+      "prize": "온누리상품권 (소정, 인원 미정)",
+      "deadline": "2026-12-25",
+      "announce": "2027-01-01경",
+      "url": "https://www.wonju.go.kr/media/selectQuiz.do?key=771&quizNo=130&pageIndex=1",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "〈내 곁에 국민연금〉 2026년 하반기호 OX 퀴즈 (정답: O·O·O — 생애 첫 연금보험료 1개월 지원 / 군복무 크레딧 복무기간 전체 / 치매안심 재산관리서비스)",
+      "host": "국민연금공단",
+      "prize": "편의점 기프티콘 (15명)",
+      "deadline": "2026-12-25",
+      "announce": "개별 연락",
+      "url": "https://form.naver.com/response/GPydxAZDVPH",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "〈내 곁에 국민연금〉 2026년 하반기호 초성 퀴즈 (정답: 치매안심재산관리서비스)",
+      "host": "국민연금공단",
+      "prize": "커피 기프티콘 (15명)",
+      "deadline": "2026-12-25",
+      "announce": "개별 연락",
+      "url": "https://form.naver.com/response/85CTF0wqK8r",
+      "collected_at": "2026-12-12T22:44:34+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "<KTX매거진> 독자 설문 조사 (네이버폼 1쪽 — 여행·40~50대·강원도·자연·보통)",
+      "host": "코레일 KTX매거진",
+      "prize": "낙산비치 숙박권(2)·캐시미어 카디건(2)·티슈 세트(10)",
+      "deadline": "2026-12-25",
+      "announce": "2027-01-27",
+      "url": "https://form.naver.com/response/6eFCHQ72qRf",
+      "collected_at": "2026-12-20T14:03:05+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
