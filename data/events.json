@@ -241,40 +241,6 @@
       }
     },
     {
-      "name": "2026 인천광역시 도시재생지원센터 홈페이지 이용자 만족도 조사 (구글폼 4쪽 12문항, 이용 경험 없음·보통)",
-      "host": "인천광역시 도시재생지원센터",
-      "prize": "메가커피 아메리카노 기프티콘 (참여자 전원·소진 시까지)",
-      "deadline": "2026-12-26",
-      "announce": "2027-01-04 개별 지급",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
-      "collected_at": "2026-12-22T14:08:02+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 사학연금 홈페이지 설문 조사 (구글폼 19쪽, 응답 확인 문항 2·3 선택, 일반 국민·미가입자)",
-      "host": "사립학교교직원연금공단(사학연금)",
-      "prize": "CU 모바일상품권 5,000원권 (100명)",
-      "deadline": "2026-12-26",
-      "announce": "2026-12-29 홈페이지·개별 안내",
-      "url": "https://forms.gle/ezQSAVoXSMV2BPHAA",
-      "collected_at": "2026-12-22T14:08:02+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 12월 강남문화재단 <홍보 이벤트 만족도 조사> (네이버폼 4쪽, 이용경험없음·서울 외 타 지역)",
       "host": "강남문화재단",
       "prize": "네이버페이 1만원 46명·컴포즈커피 모카프라페 81명",
@@ -633,40 +599,6 @@
     }
   ],
   "expired": [
-    {
-      "name": "2026년 홍보사업 이용자 만족도 조사 (5페이지)",
-      "host": "아하!(서울시립청소년성문화센터)",
-      "prize": "다이소 상품권 1만원권 30명",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-17",
-      "url": "https://forms.gle/EiS1epCPqDjBZTo2A",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년도 사학연금 홍보성과측정 종합 설문조사 (일반국민 구분)",
-      "host": "사립학교교직원연금공단",
-      "prize": "투썸 아이스 아메리카노R (300명)",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-22",
-      "url": "https://forms.gle/q7399PDVAKc5PD7v6",
-      "collected_at": "2026-12-12T22:44:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
     {
       "name": "2026 경영 우수사례(Best Practice) 온라인 시민 투표 (9건 중 2건 선택)",
       "host": "대전시설관리공단",
@@ -1644,6 +1576,40 @@
       "announce": "2027-01-27",
       "url": "https://form.naver.com/response/6eFCHQ72qRf",
       "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 인천광역시 도시재생지원센터 홈페이지 이용자 만족도 조사 (구글폼 4쪽 12문항, 이용 경험 없음·보통)",
+      "host": "인천광역시 도시재생지원센터",
+      "prize": "메가커피 아메리카노 기프티콘 (참여자 전원·소진 시까지)",
+      "deadline": "2026-12-26",
+      "announce": "2027-01-04 개별 지급",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
+      "collected_at": "2026-12-22T14:08:02+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 사학연금 홈페이지 설문 조사 (구글폼 19쪽, 응답 확인 문항 2·3 선택, 일반 국민·미가입자)",
+      "host": "사립학교교직원연금공단(사학연금)",
+      "prize": "CU 모바일상품권 5,000원권 (100명)",
+      "deadline": "2026-12-26",
+      "announce": "2026-12-29 홈페이지·개별 안내",
+      "url": "https://forms.gle/ezQSAVoXSMV2BPHAA",
+      "collected_at": "2026-12-22T14:08:02+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
