@@ -596,6 +596,74 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026년 외교부 공공데이터 대국민 수요조사 (구글폼 24문항 — 미인지·미활용 경로, 최소 주장·보통)",
+      "host": "외교부",
+      "prize": "모바일 기프티콘 (50명)",
+      "deadline": "2026-12-31",
+      "announce": "미공지",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform",
+      "collected_at": "2026-12-27T14:04:45+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "글로벌 게임산업 트렌드 Vol.79 만족도 조사 (자체 설문 — 처음 알게 됨, 척도 5, 응모 id 49a7fca2)",
+      "host": "한국콘텐츠진흥원(KOCCA)",
+      "prize": "배달의민족 2만원권 (20명)·KOCCA LED 키캡 키링 (10명)",
+      "deadline": "2026-12-31",
+      "announce": "미정",
+      "url": "https://www.kocca.kr/global/2026_9+10/survey.html",
+      "collected_at": "2026-12-27T14:04:45+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "국립한글박물관 《한박웃음》 12월호 ② 뒤집어라, 이달의 장면 (짝맞추기 — 게임은 브라우저 장애로 못 하고 응모 폼만 제출)",
+      "host": "국립한글박물관",
+      "prize": "메가MGC커피 모바일 금액권 3,000원 (20명)",
+      "deadline": "2026-12-31",
+      "announce": "개별 연락",
+      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_2.html",
+      "collected_at": "2026-12-27T14:04:45+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026 서울시자살예방센터 10대 뉴스 | 올해의 사업 투표 (5개 부문 각 1표)",
+      "host": "서울시자살예방센터",
+      "prize": "5,000원 상당 기프티콘 (100명)",
+      "deadline": "2026-12-31",
+      "announce": "2027-01 SIGNAL 1월호·개별 문자",
+      "url": "https://forms.gle/SJimwYngRas1nquEA",
+      "collected_at": "2026-12-27T14:04:45+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
