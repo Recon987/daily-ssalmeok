@@ -460,6 +460,74 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026년도 '흥미진진 공주' 만족도 및 의견 설문조사 (네이버폼 — 접해보지 못함·보통·처음 알게 됨)",
+      "host": "공주시",
+      "prize": "CU 모바일 상품권 5,000원 (30명)",
+      "deadline": "2026-12-28",
+      "announce": "미공지",
+      "url": "https://form.naver.com/response/BXdSE2kPY8T",
+      "collected_at": "2026-12-28T14:05:10+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 <한국콘텐츠진흥원> SNS 이용 만족도 및 정책사업 체감도 조사 (네이버폼 3쪽 — 팔로우 채널 없음·보통·처음 알게 됨)",
+      "host": "한국콘텐츠진흥원(KOCCA)",
+      "prize": "네이버페이 1만원 (250명)",
+      "deadline": "2026-12-30",
+      "announce": "미정",
+      "url": "https://form.naver.com/response/9y1ZKj5HJeS",
+      "collected_at": "2026-12-28T14:05:10+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 국립농업박물관 문화상품 공모전 선정작 선호도 조사 (네이버폼 — 5개 선정작 각 5문항 모두 보통)",
+      "host": "국립농업박물관",
+      "prize": "펜슬파우치 (50명)",
+      "deadline": "2026-12-31",
+      "announce": "미정",
+      "url": "https://form.naver.com/response/HGXHQpO0R8Z",
+      "collected_at": "2026-12-28T14:05:10+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "웹진 2026년 12월 '마음을 잇다' 발행 기념 퀴즈 이벤트 (정답 ④ 대한민국 국민통합 런)",
+      "host": "대통령직속 국민통합위원회",
+      "prize": "네이버포인트 1만원 교환권 (50명)·편의점 모바일 5천원 상품권 (100명)",
+      "deadline": "2026-12-30",
+      "announce": "2026-12-31 SNS 공지",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+      "collected_at": "2026-12-28T14:05:10+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
