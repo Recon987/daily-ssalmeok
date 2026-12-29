@@ -275,23 +275,6 @@
       }
     },
     {
-      "name": "연안포털 연안상식 퀴즈 이벤트 (정답: 4번 해수욕장 시설 이용료)",
-      "host": "해양수산부(해양공간정책과)",
-      "prize": "모바일 기프티콘 5,000원 상당 (100명)",
-      "deadline": "2026-12-28",
-      "announce": "미안내",
-      "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
-      "collected_at": "2026-12-25T14:05:39+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 <TS 매거진> 겨울호 '오늘도 무사고' 안전수칙 퀴즈 이벤트 (정답: 과속·횡단·몸비·휴식·벨트·점검)",
       "host": "한국교통안전공단",
       "prize": "TS 여행용 파우치 (50명)",
@@ -462,23 +445,6 @@
       }
     },
     {
-      "name": "2026년도 '흥미진진 공주' 만족도 및 의견 설문조사 (네이버폼 — 접해보지 못함·보통·처음 알게 됨)",
-      "host": "공주시",
-      "prize": "CU 모바일 상품권 5,000원 (30명)",
-      "deadline": "2026-12-28",
-      "announce": "미공지",
-      "url": "https://form.naver.com/response/BXdSE2kPY8T",
-      "collected_at": "2026-12-28T14:05:10+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "2026년 <한국콘텐츠진흥원> SNS 이용 만족도 및 정책사업 체감도 조사 (네이버폼 3쪽 — 팔로우 채널 없음·보통·처음 알게 됨)",
       "host": "한국콘텐츠진흥원(KOCCA)",
       "prize": "네이버페이 1만원 (250명)",
@@ -531,40 +497,6 @@
     }
   ],
   "expired": [
-    {
-      "name": "「우리 가족 미디어 서약」 캠페인 설문조사 이벤트 (7페이지)",
-      "host": "영상물등급위원회",
-      "prize": "네이버페이 포인트 1만원 (206명)",
-      "deadline": "2026-12-18",
-      "announce": "2026-12-21",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
-      "collected_at": "2026-12-15T14:06:41+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026 서울시 10대 뉴스 투표 (3건 선택: 저출생 대응·서울국제정원박람회·한강 드론라이트쇼)",
-      "host": "서울특별시·다음(DK비즈니스센터)",
-      "prize": "BBQ 황금올리브치킨+콜라 1.25L (50명)·투썸 아메리카노R (300명)",
-      "deadline": "2026-12-18",
-      "announce": "2026-12-24 11:00",
-      "url": "https://campaign.daum-kg.net/2026seoulnews/",
-      "collected_at": "2026-12-15T14:06:41+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
     {
       "name": "경기도의회 홈페이지 만족도 설문조사 (23문항)",
       "host": "경기도의회",
@@ -1542,6 +1474,40 @@
       "announce": "미공지",
       "url": "https://form.drugsafe.or.kr/v/lPACrd9aG38LAVw86CJQ",
       "collected_at": "2026-12-26T14:01:40+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "연안포털 연안상식 퀴즈 이벤트 (정답: 4번 해수욕장 시설 이용료)",
+      "host": "해양수산부(해양공간정책과)",
+      "prize": "모바일 기프티콘 5,000원 상당 (100명)",
+      "deadline": "2026-12-28",
+      "announce": "미안내",
+      "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
+      "collected_at": "2026-12-25T14:05:39+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년도 '흥미진진 공주' 만족도 및 의견 설문조사 (네이버폼 — 접해보지 못함·보통·처음 알게 됨)",
+      "host": "공주시",
+      "prize": "CU 모바일 상품권 5,000원 (30명)",
+      "deadline": "2026-12-28",
+      "announce": "미공지",
+      "url": "https://form.naver.com/response/BXdSE2kPY8T",
+      "collected_at": "2026-12-28T14:05:10+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
