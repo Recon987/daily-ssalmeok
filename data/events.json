@@ -105,23 +105,6 @@
       }
     },
     {
-      "name": "\"국가해양환경 온라인 교육센터(플랫폼)\" 이용만족도 및 교육과정 설문조사 (네이버폼 25문항 — 이용 경험 없음·척도 보통)",
-      "host": "국가해양환경교육센터",
-      "prize": "투썸 케이크(10)·투썸 아메리카노(90) (100명)",
-      "deadline": "2026-12-29",
-      "announce": "2026-12-30",
-      "url": "https://form.naver.com/response/AfJ4VwFUBhq",
-      "collected_at": "2026-12-20T14:03:05+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
       "name": "ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 (정답: 앤트로픽)",
       "host": "한국투자신탁운용 ACE ETF",
       "prize": "투썸플레이스 애플망고주스R+아메리카노R (50명)·망고생 케이크 (50명)",
@@ -282,23 +265,6 @@
       "announce": "2027-01-05 개별 이메일",
       "url": "https://forms.gle/yDAiMHbCshFxU3416",
       "collected_at": "2026-12-25T14:05:39+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 알기 쉬운 입법예고 만족도 조사 (구글폼 — 만족도·도움 '보통'·우선 소개 기준 2개 선택·자유의견)",
-      "host": "법제처",
-      "prize": "커피 기프티콘 (10명)",
-      "deadline": "2026-12-29",
-      "announce": "개별 안내",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSccPDL1PzMDJzkNRHQfZ01r7cyCkC8oDC97LMxNY1AkNpKQVA/viewform",
-      "collected_at": "2026-12-26T14:01:40+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
@@ -616,40 +582,6 @@
     }
   ],
   "expired": [
-    {
-      "name": "경기도의회 홈페이지 만족도 설문조사 (23문항)",
-      "host": "경기도의회",
-      "prize": "커피 기프티콘 (100명)",
-      "deadline": "2026-12-18",
-      "announce": "2026-12-30",
-      "url": "https://form.naver.com/response/JW5aCRYrKp9",
-      "collected_at": "2026-12-16T14:04:34+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "2026년 <KINAC 뉴스레터> 서비스 경험 및 만족도 설문조사 (4쪽·11문항, 뉴스레터 처음 접함)",
-      "host": "한국원자력통제기술원(KINAC)",
-      "prize": "BHC치킨 모바일금액권 3만원(10명)·교보문고 기프트카드 2만원(10명)·네이버페이 1만원(50명)",
-      "deadline": "2026-12-18",
-      "announce": "미정",
-      "url": "https://form.naver.com/response/8K10AYdT4q",
-      "collected_at": "2026-12-18T14:08:42+09:00",
-      "requires_login": false,
-      "requires_phone_auth": false,
-      "requires_sns": false,
-      "mismatch": false,
-      "last_verified": {
-        "status": "unchecked",
-        "checked_at": null
-      }
-    },
     {
       "name": "2026년 12월호 서초구 통계 퀴즈 (정답 ① O ② X)",
       "host": "서초여성가족플라자 잠원센터",
@@ -1627,6 +1559,40 @@
       "announce": "미공지",
       "url": "https://form.naver.com/response/BXdSE2kPY8T",
       "collected_at": "2026-12-28T14:05:10+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "\"국가해양환경 온라인 교육센터(플랫폼)\" 이용만족도 및 교육과정 설문조사 (네이버폼 25문항 — 이용 경험 없음·척도 보통)",
+      "host": "국가해양환경교육센터",
+      "prize": "투썸 케이크(10)·투썸 아메리카노(90) (100명)",
+      "deadline": "2026-12-29",
+      "announce": "2026-12-30",
+      "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+      "collected_at": "2026-12-20T14:03:05+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 알기 쉬운 입법예고 만족도 조사 (구글폼 — 만족도·도움 '보통'·우선 소개 기준 2개 선택·자유의견)",
+      "host": "법제처",
+      "prize": "커피 기프티콘 (10명)",
+      "deadline": "2026-12-29",
+      "announce": "개별 안내",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSccPDL1PzMDJzkNRHQfZ01r7cyCkC8oDC97LMxNY1AkNpKQVA/viewform",
+      "collected_at": "2026-12-26T14:01:40+09:00",
       "requires_login": false,
       "requires_phone_auth": false,
       "requires_sns": false,
