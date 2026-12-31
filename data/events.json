@@ -579,6 +579,159 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "2026년 영화의전당 고객만족도조사(공연) (구글폼 6쪽 — 경험없음·보통·이용현황 최소 선택지 '연1회'·기타 '방문 경험 없음')",
+      "host": "영화의전당",
+      "prize": "공연 관람권 1인 2매 (10명)",
+      "deadline": "2026-12-31",
+      "announce": "미공지",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgcLGkQFIB6QqM_PeHbMbJ-g0GcEgwdug7zZ8LlI04kPlBEg/viewform",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 영화의전당 고객만족도조사(영화) (구글폼 — 경험없음·몰라서·비회원)",
+      "host": "영화의전당",
+      "prize": "영화 관람권 1인 2매 (10명)",
+      "deadline": "2026-12-31",
+      "announce": "미공지",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMjzmL66Z3vO3APTSeDnKCiEl3rDqbVsMhW_eD1CnYf5o5SQ/viewform",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "맥스봉 탐구생활 2027년, 맥스봉에게 새해 덕담 한마디! (MS폼 — 최신 마케팅 트렌드 선택·이메일)",
+      "host": "CJ올리브네트웍스",
+      "prize": "네이버페이 3,000원 (참여자 전원)",
+      "deadline": "2027-01-08",
+      "announce": "2027-01-15 발송(1/13 수령 확인 이메일)",
+      "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xfVq7k9oOUWetmR5OvCAJ4TgmR4Tbg1IkriubUI5MFpUNUhSTkZWUVFTS0ZURlJLT1czNVJLTkk0Ty4u",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 중구소식지 만족도 설문조사 (구글폼 — 미구독·기타(타 지역)·구독 의향 '있음'·설문 이벤트 응모만 체크)",
+      "host": "대전광역시 중구",
+      "prize": "중구통 포인트 5,000원 (50명)",
+      "deadline": "2027-01-22",
+      "announce": "미공지",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZ4TJBXgXbmovKL2hotrlXYm2aulNE0HCLENkET9Zf6fP2hQ/viewform",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "독립기념관 웹진 2026 Vol.442 겨울호 「독립 타임라인을 맞혀라!」 (정답 ②-③-①)",
+      "host": "독립기념관",
+      "prize": "커피 기프티콘 (10명)",
+      "deadline": "2027-01-22",
+      "announce": "2027-01-25",
+      "url": "https://form.naver.com/response/JF5JNqldAvq",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "대구광역시 금주의 퀴즈 제385회 (정답 패스)",
+      "host": "대구광역시",
+      "prize": "모바일 상품권 5,000원 (10명)",
+      "deadline": "2027-01-03",
+      "announce": "2027-01-04",
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "한국지역정보개발원과 함께하는 이벤트 '초성퀴즈 풀고 경품 받자' (정답 에이전틱 워크플로)",
+      "host": "한국지역정보개발원",
+      "prize": "도미노피자 기프트콘 (6명)",
+      "deadline": "2027-01-03",
+      "announce": "미공지",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "<녹녹, 자연을 두드리다> 사보 만족도 평가 (구글폼 4쪽 — 미접함·보통·처음 알게 됨)",
+      "host": "한국수목원정원관리원",
+      "prize": "투썸플레이스 아메리카노 기프티콘 (20명)",
+      "deadline": "2027-01-08",
+      "announce": "미공지",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "새만금개발청 누리집 사용자 만족도 조사 (자체 설문 19문항 모두 보통·기타의견)",
+      "host": "새만금개발청",
+      "prize": "1만원 상당 상품권 (추첨 인원 미공지)",
+      "deadline": "2026-12-31",
+      "announce": "2026년 12월 중 개별 문자",
+      "url": "https://saemangeum.go.kr/sda/qustn/form.do?key=2012055223628",
+      "collected_at": "2026-12-31T14:07:23+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
