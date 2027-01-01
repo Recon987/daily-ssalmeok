@@ -222,6 +222,57 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "《미디어 이슈&트렌드》 77호 독자 퀴즈 이벤트 (네이버폼 — 정답 NAB)",
+      "host": "한국방송통신전파진흥원(KCA)",
+      "prize": "메가MGC커피 아메리카노 모바일쿠폰 (100명)",
+      "deadline": "2027-01-31",
+      "announce": "《미디어 이슈&트렌드》 78호 웹진(2027년 2월)",
+      "url": "https://form.naver.com/response/6WbAiHeF2vl",
+      "collected_at": "2027-01-01T14:07:57+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "2026년 《미디어 이슈&트렌드》 웹진 만족도 조사 (네이버폼 6쪽 — 구독 1개월 미만·인터넷 검색 경로·만족도 모두 보통·기술리포트 관심)",
+      "host": "한국방송통신전파진흥원(KCA)",
+      "prize": "소정의 선물 (30명)",
+      "deadline": "2027-01-31",
+      "announce": "미안내",
+      "url": "https://form.naver.com/response/4YFsW9kHEbL",
+      "collected_at": "2027-01-01T14:07:57+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "「인천의정소식」 166호 독자 설문조사 (시의회 자체 설문 9문항 — 온라인 매체·이벤트 참여 목적·만족도 보통)",
+      "host": "인천광역시의회",
+      "prize": "커피 기프티콘 (6명)",
+      "deadline": "2027-01-30",
+      "announce": "《인천의정소식》 제167호 발간 시 개별 연락",
+      "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?pgno=1&vote_seq=100",
+      "collected_at": "2027-01-01T14:07:57+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
