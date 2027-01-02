@@ -324,6 +324,74 @@
         "status": "unchecked",
         "checked_at": null
       }
+    },
+    {
+      "name": "월간 <서울의회> 웹진 vol.291 가로세로 낱말퀴즈 (정답 낙희낙희·생태계·해맞이·맞춤형·민생사업·이희동, 구글폼)",
+      "host": "서울특별시의회",
+      "prize": "투썸플레이스 떠먹는 아박+아메리카노 (10명)",
+      "deadline": "2027-01-24",
+      "announce": "《서울의회》 2027년 2월호 웹진",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqSJrMEQHUXjHdTR4hPzPyRE4JadGm0YB6mY621lb_bD_yyQ/viewform",
+      "collected_at": "2027-01-02T14:07:53+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "하늘을 위한 초록빛 선택, SAF 퀴즈 (정답 ② Sustainable Aviation Fuel·③ 항공 분야 온실가스 배출량 감축, 2문항)",
+      "host": "한국항공협회",
+      "prize": "해피콘 모바일 금액권 5,000원권 (60명)",
+      "deadline": "2027-01-14",
+      "announce": "2027-01-20",
+      "url": "https://airtransport.or.kr/SAF_quiz_event.html",
+      "collected_at": "2027-01-02T14:07:53+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "팔공메아리 2027년 1월호 퀴즈 (정답 정미년, 소식지 만족도 3문항)",
+      "host": "대구광역시 동구",
+      "prize": "소정의 선물 (정답자 추첨·품목/인원 미공개)",
+      "deadline": "2027-01-10",
+      "announce": "2027-01-25",
+      "url": "https://www.dong.daegu.kr/portal/quiz/quizView.do?mid=0201041000",
+      "collected_at": "2027-01-02T14:07:53+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "동래고을 366호 얼쑤동래퀴즈 (정답 ③ 환, 구 / ② 31주년)",
+      "host": "부산광역시 동래구",
+      "prize": "협찬 상품 (당첨자 거주지 우편 발송·인원 미공개)",
+      "deadline": "2027-01-14",
+      "announce": "동래고을 367호 및 구 홈페이지",
+      "url": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000104001009000",
+      "collected_at": "2027-01-02T14:07:53+09:00",
+      "requires_login": false,
+      "requires_phone_auth": false,
+      "requires_sns": false,
+      "mismatch": false,
+      "last_verified": {
+        "status": "unchecked",
+        "checked_at": null
+      }
     }
   ],
   "expired": [
